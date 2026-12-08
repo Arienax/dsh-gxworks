@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0
+
+runtime/*.zip -text
+skills/gxworks-mcp-router/** text eol=lf

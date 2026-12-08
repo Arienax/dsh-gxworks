@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: AGPL-3.0
+
+node_modules/
+npm-debug.log*
+*.tgz
+dist/
+.DS_Store
+Thumbs.db
+market/.plugin-market-cache/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.dsh/
+*.local.json

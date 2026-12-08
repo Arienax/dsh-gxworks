@@ -1,0 +1,66 @@
+{
+  "name": "dsh-gxworks",
+  "version": "0.5.2",
+  "description": "Read, generate and edit Mitsubishi PLC projects in DeepSeek Harness. Includes the GXWorks Agent MCP backend for Windows x64. GitHub project at https://github.com/Arienax/dsh-gxworks Bundled GXWorks Agent 0.5.2 is licensed under AGPL-3.0.",
+  "license": "AGPL-3.0",
+  "author": "Arienax",
+  "homepage": "https://github.com/Arienax/dsh-gxworks#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Arienax/dsh-gxworks.git"
+  },
+  "icon": "icon.svg",
+  "type": "module",
+  "main": "./index.mjs",
+  "engines": {
+    "node": ">=24.9.0",
+    "dsh": ">=0.2.2-rc.3 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.mjs",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.mjs",
+    "launch/design-review.mjs",
+    "cordis.patch.yml",
+    "launch/mcp-launch.mjs",
+    "launch/bundled-runtime.mjs",
+    "runtime/backend.json",
+    "runtime/GXWorks-Agent-MCP-windows-x64.zip",
+    "runtime/README.md",
+    "scripts/check-package.mjs",
+    "skills/**/*.md",
+    "skills/**/*.txt",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check launch/mcp-launch.mjs && node --test --test-concurrency=1 tests/*.test.mjs",
+    "sync-skill": "node scripts/sync-skill.mjs",
+    "prepack": "node scripts/check-package.mjs",
+    "prepare-runtime": "node launch/bundled-runtime.mjs",
+    "check-install": "node scripts/check-install.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "mcp",
+    "skill",
+    "gxworks",
+    "plc",
+    "mitsubishi"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": "0.5.2",
+  "release": "0.5.2-594dfb7",
+  "sourceCommit": "594dfb7d60d6994c900a92ce02666b9e5b50085f",
+  "repository": "https://github.com/Arienax/gxworks-agent",
+  "archive": "GXWorks-Agent-MCP-windows-x64.zip",
+  "directory": "GXWorks-Agent-MCP",
+  "executable": "gxworks-agent-mcp.exe",
+  "platform": "win32",
+  "arch": "x64"
+}

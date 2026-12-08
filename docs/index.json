@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "title": "GXWorks Agent Plugins",
+  "description": "内置完整 GXWorks Agent MCP 后端与 PLC 任务路由技能的 DeepSeek Harness 插件。",
+  "plugins": [
+    {
+      "name": "dsh-gxworks",
+      "title": {
+        "en": "GXWorks Agent (MCP + Skill)",
+        "zh": "GXWorks Agent（MCP + Skill）"
+      },
+      "description": {
+        "en": "Read, generate and edit Mitsubishi PLC projects in DeepSeek Harness. The Windows x64 plugin bundles the MCP backend and routing skill, and works with GX Works2 for compilation and Simulator2 for observation. GitHub project at https://github.com/Arienax/dsh-gxworks",
+        "zh": "在 DeepSeek Harness 中读取、生成和编辑三菱 PLC 工程。Windows x64 版内置 MCP 后端和路由技能，可连接 GX Works2 编译工程、用 Simulator2 观察运行状态。GitHub 项目地址 https://github.com/Arienax/dsh-gxworks"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KICA8dGl0bGUgaWQ9InRpdGxlIj5HWFdvcmtzIEFnZW50PC90aXRsZT4KICA8cmVjdCB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIGZpbGw9IiNmZmZmZmYiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgwLjc4KSI+CiAgICA8cGF0aCBkPSJNMTMgODlINjVWNTIuNUw5Ni41IDIxSDExMVYxOTFIODAuNUw2NSAxNzUuNVYxMjdIMTNaIi8+CiAgICA8cGF0aCBkPSJNMjQzIDE2N0gxOTFWMjAzLjVMMTU5LjUgMjM1SDE0NVY2NUgxNzUuNUwxOTEgODAuNVYxMjlIMjQzWiIvPgogIDwvZz4KPC9zdmc+Cg==",
+      "author": "Arienax",
+      "homepage": "https://github.com/Arienax/dsh-gxworks#readme",
+      "repository": {
+        "url": "https://github.com/Arienax/dsh-gxworks"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "mcp",
+          "skill",
+          "gxworks",
+          "plc",
+          "mitsubishi"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.4.4",
+          "publishTimestamp": 1795925885,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
