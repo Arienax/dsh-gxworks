@@ -1,0 +1,1389 @@
+<svg width="1100" height="4761" xmlns="http://www.w3.org/2000/svg" data-source-format="ordered-ladder"><rect width="1100" height="4761" fill="#181818"/><line x1="60" y1="20" x2="60" y2="4741" stroke="#cccccc" stroke-width="3.5" />
+<line x1="1040" y1="20" x2="1040" y2="4741" stroke="#cccccc" stroke-width="3.5" />
+<g class="source-network" data-network="1">
+<metadata>[{&quot;record_index&quot;: 0, &quot;source_offset&quot;: 79, &quot;raw_hex&quot;: &quot;030003049c0104&quot;, &quot;step&quot;: 0, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;X1&quot;]}, {&quot;record_index&quot;: 1, &quot;source_offset&quot;: 86, &quot;raw_hex&quot;: &quot;03060304900004&quot;, &quot;step&quot;: 1, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OR&quot;, &quot;args&quot;: [&quot;M0&quot;]}, {&quot;record_index&quot;: 2, &quot;source_offset&quot;: 93, &quot;raw_hex&quot;: &quot;030c03049c0304&quot;, &quot;step&quot;: 2, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;AND&quot;, &quot;args&quot;: [&quot;X3&quot;]}, {&quot;record_index&quot;: 3, &quot;source_offset&quot;: 100, &quot;raw_hex&quot;: &quot;03200304900004&quot;, &quot;step&quot;: 3, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;M0&quot;]}]</metadata>
+<text x="25" y="85" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="8.06" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="60" y1="80" x2="72.5" y2="80" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="0" data-op="LD">
+<title>X1: 启动按钮NO</title>
+<line x1="72.5" y1="80" x2="85.5" y2="80" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="80" x2="122.5" y2="80" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="65" x2="85.5" y2="95" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="65" x2="109.5" y2="95" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="60" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">X1</text>
+<defs><clipPath id="annotation-1"><rect x="66.0" y="94" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-1)">
+<text x="97.5" y="105" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="57.64" lengthAdjust="spacingAndGlyphs">启动按钮NO</text>
+</g>
+</g>
+<line x1="122.5" y1="80" x2="135" y2="80" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="80" x2="135" y2="80" stroke="#cccccc" stroke-width="1.5" />
+<line x1="60" y1="165" x2="72.5" y2="165" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="1" data-op="OR">
+<title>M0: 运行标志</title>
+<line x1="72.5" y1="165" x2="85.5" y2="165" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="165" x2="122.5" y2="165" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="150" x2="85.5" y2="180" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="150" x2="109.5" y2="180" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="145" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="19.11" lengthAdjust="spacingAndGlyphs">M0</text>
+<defs><clipPath id="annotation-2"><rect x="66.0" y="179" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-2)">
+<text x="97.5" y="190" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="44" lengthAdjust="spacingAndGlyphs">运行标志</text>
+</g>
+</g>
+<line x1="122.5" y1="165" x2="135" y2="165" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="165" x2="135" y2="165" stroke="#cccccc" stroke-width="1.5" />
+<line x1="60" y1="80" x2="60" y2="165" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="80" x2="135" y2="165" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="80" x2="147.5" y2="80" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="2" data-op="AND">
+<title>X3: 停止信号NC</title>
+<line x1="147.5" y1="80" x2="160.5" y2="80" stroke="#cccccc" stroke-width="1.5" />
+<line x1="184.5" y1="80" x2="197.5" y2="80" stroke="#cccccc" stroke-width="1.5" />
+<line x1="160.5" y1="65" x2="160.5" y2="95" stroke="#cccccc" stroke-width="2.5" />
+<line x1="184.5" y1="65" x2="184.5" y2="95" stroke="#cccccc" stroke-width="2.5" />
+<text x="172.5" y="60" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">X3</text>
+<defs><clipPath id="annotation-3"><rect x="141.0" y="94" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-3)">
+<text x="172.5" y="105" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="57.64" lengthAdjust="spacingAndGlyphs">停止信号NC</text>
+</g>
+</g>
+<line x1="197.5" y1="80" x2="210" y2="80" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="210" data-y="80">
+<circle cx="210" cy="80" r="3" fill="#9cdcfe" />
+<text x="217" y="95" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="210" y1="80" x2="210" y2="80" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="80" x2="930" y2="80" stroke="#cccccc" stroke-width="1.5" />
+<line x1="930" y1="80" x2="940.0" y2="80" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="COIL" data-source-index="3" data-op="OUT">
+<title>M0: 运行标志</title>
+<path d="M 959.0 65 Q 949.0 80 959.0 95" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 991.0 65 Q 1001.0 80 991.0 95" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="940.0" y1="80" x2="954.0" y2="80" stroke="#cccccc" stroke-width="1.5" />
+<line x1="996.0" y1="80" x2="1010.0" y2="80" stroke="#cccccc" stroke-width="1.5" />
+<text x="975.0" y="84" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="19.11" lengthAdjust="spacingAndGlyphs">M0</text>
+<defs><clipPath id="annotation-4"><rect x="936.0" y="94" width="78" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-4)">
+<text x="975.0" y="105" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="44" lengthAdjust="spacingAndGlyphs">运行标志</text>
+</g>
+</g>
+<line x1="1010.0" y1="80" x2="1040" y2="80" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="2">
+<metadata>[{&quot;record_index&quot;: 4, &quot;source_offset&quot;: 107, &quot;raw_hex&quot;: &quot;03000304900004&quot;, &quot;step&quot;: 4, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;M0&quot;]}, {&quot;record_index&quot;: 5, &quot;source_offset&quot;: 114, &quot;raw_hex&quot;: &quot;031a03&quot;, &quot;step&quot;: 5, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPS&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 6, &quot;source_offset&quot;: 117, &quot;raw_hex&quot;: &quot;032003049d0004&quot;, &quot;step&quot;: 6, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;Y0&quot;]}, {&quot;record_index&quot;: 7, &quot;source_offset&quot;: 124, &quot;raw_hex&quot;: &quot;031b03&quot;, &quot;step&quot;: 7, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MRD&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 8, &quot;source_offset&quot;: 127, &quot;raw_hex&quot;: &quot;032003049d0204&quot;, &quot;step&quot;: 8, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;Y2&quot;]}, {&quot;record_index&quot;: 9, &quot;source_offset&quot;: 134, &quot;raw_hex&quot;: &quot;031c03&quot;, &quot;step&quot;: 9, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPP&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 10, &quot;source_offset&quot;: 137, &quot;raw_hex&quot;: &quot;06400503110604a8000404e80104&quot;, &quot;step&quot;: 10, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;AND&gt;=&quot;, &quot;args&quot;: [&quot;D0&quot;, &quot;K1&quot;]}, {&quot;record_index&quot;: 11, &quot;source_offset&quot;: 151, &quot;raw_hex&quot;: &quot;03200304900a04&quot;, &quot;step&quot;: 15, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;M10&quot;]}]</metadata>
+<text x="25" y="325" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="8.06" lengthAdjust="spacingAndGlyphs">2</text>
+<line x1="60" y1="320" x2="72.5" y2="320" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="0" data-op="LD">
+<title>M0: 运行标志</title>
+<line x1="72.5" y1="320" x2="85.5" y2="320" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="320" x2="122.5" y2="320" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="305" x2="85.5" y2="335" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="305" x2="109.5" y2="335" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="300" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="19.11" lengthAdjust="spacingAndGlyphs">M0</text>
+<defs><clipPath id="annotation-5"><rect x="66.0" y="334" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-5)">
+<text x="97.5" y="345" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="44" lengthAdjust="spacingAndGlyphs">运行标志</text>
+</g>
+</g>
+<line x1="122.5" y1="320" x2="135" y2="320" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="135" data-y="320">
+<circle cx="135" cy="320" r="3" fill="#9cdcfe" />
+<text x="142" y="335" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="135" y1="320" x2="135" y2="320" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="1" data-op="MPS" data-anchor="0">
+<text x="143" y="312" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPS</text>
+</g>
+<line x1="135" y1="320" x2="135" y2="320" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="320" x2="930" y2="320" stroke="#cccccc" stroke-width="1.5" />
+<line x1="930" y1="320" x2="940.0" y2="320" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="COIL" data-source-index="2" data-op="OUT">
+<title>Y0: 入口输送带</title>
+<path d="M 959.0 305 Q 949.0 320 959.0 335" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 991.0 305 Q 1001.0 320 991.0 335" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="940.0" y1="320" x2="954.0" y2="320" stroke="#cccccc" stroke-width="1.5" />
+<line x1="996.0" y1="320" x2="1010.0" y2="320" stroke="#cccccc" stroke-width="1.5" />
+<text x="975.0" y="324" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">Y0</text>
+<defs><clipPath id="annotation-6"><rect x="936.0" y="334" width="78" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-6)">
+<text x="975.0" y="345" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="55" lengthAdjust="spacingAndGlyphs">入口输送带</text>
+</g>
+</g>
+<line x1="1010.0" y1="320" x2="1040" y2="320" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="320" x2="135" y2="405" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="3" data-op="MRD" data-anchor="0">
+<text x="143" y="397" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MRD</text>
+</g>
+<line x1="135" y1="405" x2="135" y2="405" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="405" x2="930" y2="405" stroke="#cccccc" stroke-width="1.5" />
+<line x1="930" y1="405" x2="940.0" y2="405" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="COIL" data-source-index="4" data-op="OUT">
+<title>Y2: 出口输送带</title>
+<path d="M 959.0 390 Q 949.0 405 959.0 420" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 991.0 390 Q 1001.0 405 991.0 420" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="940.0" y1="405" x2="954.0" y2="405" stroke="#cccccc" stroke-width="1.5" />
+<line x1="996.0" y1="405" x2="1010.0" y2="405" stroke="#cccccc" stroke-width="1.5" />
+<text x="975.0" y="409" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">Y2</text>
+<defs><clipPath id="annotation-7"><rect x="936.0" y="419" width="78" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-7)">
+<text x="975.0" y="430" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="55" lengthAdjust="spacingAndGlyphs">出口输送带</text>
+</g>
+</g>
+<line x1="1010.0" y1="405" x2="1040" y2="405" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="405" x2="135" y2="490" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="5" data-op="MPP" data-anchor="0">
+<text x="143" y="482" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPP</text>
+</g>
+<line x1="135" y1="490" x2="135" y2="490" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="490" x2="145.0" y2="490" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="BLOCK_INPUT" data-source-index="6" data-op="AND&gt;=">
+<title>&gt;= D0 K1: D0: 视觉颜色码</title>
+<line x1="145.0" y1="476" x2="145.0" y2="504" stroke="#cccccc" stroke-width="2.5" />
+<line x1="145.0" y1="476" x2="151.0" y2="476" stroke="#cccccc" stroke-width="2.5" />
+<line x1="145.0" y1="504" x2="151.0" y2="504" stroke="#cccccc" stroke-width="2.5" />
+<line x1="240.0" y1="476" x2="240.0" y2="504" stroke="#cccccc" stroke-width="2.5" />
+<line x1="240.0" y1="476" x2="234.0" y2="476" stroke="#cccccc" stroke-width="2.5" />
+<line x1="240.0" y1="504" x2="234.0" y2="504" stroke="#cccccc" stroke-width="2.5" />
+<text x="192.5" y="494" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="54.56" lengthAdjust="spacingAndGlyphs">&gt;= D0 K1</text>
+<defs><clipPath id="annotation-8"><rect x="141.0" y="504" width="103" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-8)">
+<text x="192.5" y="515" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="82.28" lengthAdjust="spacingAndGlyphs">D0: 视觉颜色码</text>
+</g>
+</g>
+<line x1="240.0" y1="490" x2="250" y2="490" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="6" data-x="250" data-y="490">
+<circle cx="250" cy="490" r="3" fill="#9cdcfe" />
+<text x="257" y="505" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A6</text>
+</g>
+<line x1="250" y1="490" x2="250" y2="490" stroke="#cccccc" stroke-width="1.5" />
+<line x1="250" y1="490" x2="930" y2="490" stroke="#cccccc" stroke-width="1.5" />
+<line x1="930" y1="490" x2="940.0" y2="490" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="COIL" data-source-index="7" data-op="OUT">
+<title>M10: 物料识别中</title>
+<path d="M 959.0 475 Q 949.0 490 959.0 505" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 991.0 475 Q 1001.0 490 991.0 505" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="940.0" y1="490" x2="954.0" y2="490" stroke="#cccccc" stroke-width="1.5" />
+<line x1="996.0" y1="490" x2="1010.0" y2="490" stroke="#cccccc" stroke-width="1.5" />
+<text x="975.0" y="494" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M10</text>
+<defs><clipPath id="annotation-9"><rect x="936.0" y="504" width="78" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-9)">
+<text x="975.0" y="515" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="55" lengthAdjust="spacingAndGlyphs">物料识别中</text>
+</g>
+</g>
+<line x1="1010.0" y1="490" x2="1040" y2="490" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="3">
+<metadata>[{&quot;record_index&quot;: 12, &quot;source_offset&quot;: 158, &quot;raw_hex&quot;: &quot;0402020404900a04&quot;, &quot;step&quot;: 16, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LDP&quot;, &quot;args&quot;: [&quot;M10&quot;]}, {&quot;record_index&quot;: 13, &quot;source_offset&quot;: 166, &quot;raw_hex&quot;: &quot;03200304900b04&quot;, &quot;step&quot;: 18, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;M11&quot;]}]</metadata>
+<text x="25" y="650" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="8.06" lengthAdjust="spacingAndGlyphs">3</text>
+<line x1="60" y1="645" x2="72.5" y2="645" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="P" data-source-index="0" data-op="LDP">
+<title>M10: 物料识别中</title>
+<line x1="72.5" y1="645" x2="85.5" y2="645" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="645" x2="122.5" y2="645" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="630" x2="85.5" y2="660" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="630" x2="109.5" y2="660" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="649" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#cccccc" text-anchor="middle" textLength="8.68" lengthAdjust="spacingAndGlyphs">↑</text>
+<text x="97.5" y="625" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M10</text>
+<defs><clipPath id="annotation-10"><rect x="66.0" y="659" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-10)">
+<text x="97.5" y="670" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="55" lengthAdjust="spacingAndGlyphs">物料识别中</text>
+</g>
+</g>
+<line x1="122.5" y1="645" x2="135" y2="645" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="135" data-y="645">
+<circle cx="135" cy="645" r="3" fill="#9cdcfe" />
+<text x="142" y="660" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="135" y1="645" x2="135" y2="645" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="645" x2="930" y2="645" stroke="#cccccc" stroke-width="1.5" />
+<line x1="930" y1="645" x2="940.0" y2="645" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="COIL" data-source-index="1" data-op="OUT">
+<title>M11: 识别上升沿</title>
+<path d="M 959.0 630 Q 949.0 645 959.0 660" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 991.0 630 Q 1001.0 645 991.0 660" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="940.0" y1="645" x2="954.0" y2="645" stroke="#cccccc" stroke-width="1.5" />
+<line x1="996.0" y1="645" x2="1010.0" y2="645" stroke="#cccccc" stroke-width="1.5" />
+<text x="975.0" y="649" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M11</text>
+<defs><clipPath id="annotation-11"><rect x="936.0" y="659" width="78" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-11)">
+<text x="975.0" y="670" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="55" lengthAdjust="spacingAndGlyphs">识别上升沿</text>
+</g>
+</g>
+<line x1="1010.0" y1="645" x2="1040" y2="645" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="4">
+<metadata>[{&quot;record_index&quot;: 14, &quot;source_offset&quot;: 173, &quot;raw_hex&quot;: &quot;0402020405904c1f05&quot;, &quot;step&quot;: 19, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LDP&quot;, &quot;args&quot;: [&quot;M8012&quot;]}, {&quot;record_index&quot;: 15, &quot;source_offset&quot;: 182, &quot;raw_hex&quot;: &quot;030c0304900004&quot;, &quot;step&quot;: 21, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;AND&quot;, &quot;args&quot;: [&quot;M0&quot;]}, {&quot;record_index&quot;: 16, &quot;source_offset&quot;: 189, &quot;raw_hex&quot;: &quot;03200304900c04&quot;, &quot;step&quot;: 22, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;M12&quot;]}]</metadata>
+<text x="25" y="805" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="8.06" lengthAdjust="spacingAndGlyphs">4</text>
+<line x1="60" y1="800" x2="70.855" y2="800" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="P" data-source-index="0" data-op="LDP">
+<title>M8012</title>
+<line x1="70.855" y1="800" x2="85.5" y2="800" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="800" x2="124.145" y2="800" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="785" x2="85.5" y2="815" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="785" x2="109.5" y2="815" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="804" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#cccccc" text-anchor="middle" textLength="8.68" lengthAdjust="spacingAndGlyphs">↑</text>
+<text x="97.5" y="780" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="43.29" lengthAdjust="spacingAndGlyphs">M8012</text>
+</g>
+<line x1="124.145" y1="800" x2="135" y2="800" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="800" x2="147.5" y2="800" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="1" data-op="AND">
+<title>M0: 运行标志</title>
+<line x1="147.5" y1="800" x2="160.5" y2="800" stroke="#cccccc" stroke-width="1.5" />
+<line x1="184.5" y1="800" x2="197.5" y2="800" stroke="#cccccc" stroke-width="1.5" />
+<line x1="160.5" y1="785" x2="160.5" y2="815" stroke="#cccccc" stroke-width="2.5" />
+<line x1="184.5" y1="785" x2="184.5" y2="815" stroke="#cccccc" stroke-width="2.5" />
+<text x="172.5" y="780" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="19.11" lengthAdjust="spacingAndGlyphs">M0</text>
+<defs><clipPath id="annotation-12"><rect x="141.0" y="814" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-12)">
+<text x="172.5" y="825" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="44" lengthAdjust="spacingAndGlyphs">运行标志</text>
+</g>
+</g>
+<line x1="197.5" y1="800" x2="210" y2="800" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="210" data-y="800">
+<circle cx="210" cy="800" r="3" fill="#9cdcfe" />
+<text x="217" y="815" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="210" y1="800" x2="210" y2="800" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="800" x2="930" y2="800" stroke="#cccccc" stroke-width="1.5" />
+<line x1="930" y1="800" x2="940.0" y2="800" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="COIL" data-source-index="2" data-op="OUT">
+<title>M12: 100ms移位节拍</title>
+<path d="M 959.0 785 Q 949.0 800 959.0 815" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 991.0 785 Q 1001.0 800 991.0 815" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="940.0" y1="800" x2="954.0" y2="800" stroke="#cccccc" stroke-width="1.5" />
+<line x1="996.0" y1="800" x2="1010.0" y2="800" stroke="#cccccc" stroke-width="1.5" />
+<text x="975.0" y="804" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M12</text>
+<defs><clipPath id="annotation-13"><rect x="936.0" y="814" width="78" height="34" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-13)">
+<text x="975.0" y="825" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="67.1" lengthAdjust="spacingAndGlyphs">100ms移位节</text>
+<text x="975.0" y="840" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="11" lengthAdjust="spacingAndGlyphs">拍</text>
+</g>
+</g>
+<line x1="1010.0" y1="800" x2="1040" y2="800" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="5">
+<metadata>[{&quot;record_index&quot;: 17, &quot;source_offset&quot;: 196, &quot;raw_hex&quot;: &quot;03000304900c04&quot;, &quot;step&quot;: 23, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;M12&quot;]}, {&quot;record_index&quot;: 18, &quot;source_offset&quot;: 203, &quot;raw_hex&quot;: &quot;055109070505909001050490640404e8640404e80104&quot;, &quot;step&quot;: 24, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;SFTL&quot;, &quot;args&quot;: [&quot;M400&quot;, &quot;M100&quot;, &quot;K100&quot;, &quot;K1&quot;]}]</metadata>
+<text x="25" y="963" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="8.06" lengthAdjust="spacingAndGlyphs">5</text>
+<line x1="60" y1="958" x2="72.5" y2="958" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="0" data-op="LD">
+<title>M12: 100ms移位节拍</title>
+<line x1="72.5" y1="958" x2="85.5" y2="958" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="958" x2="122.5" y2="958" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="943" x2="85.5" y2="973" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="943" x2="109.5" y2="973" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="938" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M12</text>
+<defs><clipPath id="annotation-14"><rect x="66.0" y="972" width="63" height="34" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-14)">
+<text x="97.5" y="983" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="56.1" lengthAdjust="spacingAndGlyphs">100ms移位</text>
+<text x="97.5" y="998" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="22" lengthAdjust="spacingAndGlyphs">节拍</text>
+</g>
+</g>
+<line x1="122.5" y1="958" x2="135" y2="958" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="135" data-y="958">
+<circle cx="135" cy="958" r="3" fill="#9cdcfe" />
+<text x="142" y="973" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="135" y1="958" x2="135" y2="958" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="958" x2="820.9" y2="958" stroke="#cccccc" stroke-width="1.5" />
+<line x1="820.9" y1="958" x2="830.9000000000001" y2="958" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="1" data-op="SFTL">
+<title>SFTL M400 M100 K100 K1: M400: 蓝色零位源
+M100: 蓝色跟踪区</title>
+<line x1="830.9000000000001" y1="944" x2="830.9000000000001" y2="972" stroke="#cccccc" stroke-width="2.5" />
+<line x1="830.9000000000001" y1="944" x2="836.9000000000001" y2="944" stroke="#cccccc" stroke-width="2.5" />
+<line x1="830.9000000000001" y1="972" x2="836.9000000000001" y2="972" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="944" x2="1010.0" y2="972" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="944" x2="1004.0" y2="944" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="972" x2="1004.0" y2="972" stroke="#cccccc" stroke-width="2.5" />
+<text x="920.45" y="962" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="155.1" lengthAdjust="spacingAndGlyphs">SFTL M400 M100 K100 K1</text>
+<defs><clipPath id="annotation-15"><rect x="826.9000000000001" y="972" width="187.1" height="34" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-15)">
+<text x="920.45" y="983" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="98.45" lengthAdjust="spacingAndGlyphs">M400: 蓝色零位源</text>
+<text x="920.45" y="998" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="98.45" lengthAdjust="spacingAndGlyphs">M100: 蓝色跟踪区</text>
+</g>
+</g>
+<line x1="1010.0" y1="958" x2="1040" y2="958" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="6">
+<metadata>[{&quot;record_index&quot;: 19, &quot;source_offset&quot;: 225, &quot;raw_hex&quot;: &quot;03000304900c04&quot;, &quot;step&quot;: 33, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;M12&quot;]}, {&quot;record_index&quot;: 20, &quot;source_offset&quot;: 232, &quot;raw_hex&quot;: &quot;055109070505909101050490c80404e8640404e80104&quot;, &quot;step&quot;: 34, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;SFTL&quot;, &quot;args&quot;: [&quot;M401&quot;, &quot;M200&quot;, &quot;K100&quot;, &quot;K1&quot;]}]</metadata>
+<text x="25" y="1121" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="8.06" lengthAdjust="spacingAndGlyphs">6</text>
+<line x1="60" y1="1116" x2="72.5" y2="1116" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="0" data-op="LD">
+<title>M12: 100ms移位节拍</title>
+<line x1="72.5" y1="1116" x2="85.5" y2="1116" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="1116" x2="122.5" y2="1116" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="1101" x2="85.5" y2="1131" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="1101" x2="109.5" y2="1131" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="1096" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M12</text>
+<defs><clipPath id="annotation-16"><rect x="66.0" y="1130" width="63" height="34" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-16)">
+<text x="97.5" y="1141" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="56.1" lengthAdjust="spacingAndGlyphs">100ms移位</text>
+<text x="97.5" y="1156" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="22" lengthAdjust="spacingAndGlyphs">节拍</text>
+</g>
+</g>
+<line x1="122.5" y1="1116" x2="135" y2="1116" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="135" data-y="1116">
+<circle cx="135" cy="1116" r="3" fill="#9cdcfe" />
+<text x="142" y="1131" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="135" y1="1116" x2="135" y2="1116" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="1116" x2="820.9" y2="1116" stroke="#cccccc" stroke-width="1.5" />
+<line x1="820.9" y1="1116" x2="830.9000000000001" y2="1116" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="1" data-op="SFTL">
+<title>SFTL M401 M200 K100 K1: M401: 绿色零位源
+M200: 绿色跟踪区</title>
+<line x1="830.9000000000001" y1="1102" x2="830.9000000000001" y2="1130" stroke="#cccccc" stroke-width="2.5" />
+<line x1="830.9000000000001" y1="1102" x2="836.9000000000001" y2="1102" stroke="#cccccc" stroke-width="2.5" />
+<line x1="830.9000000000001" y1="1130" x2="836.9000000000001" y2="1130" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="1102" x2="1010.0" y2="1130" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="1102" x2="1004.0" y2="1102" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="1130" x2="1004.0" y2="1130" stroke="#cccccc" stroke-width="2.5" />
+<text x="920.45" y="1120" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="155.1" lengthAdjust="spacingAndGlyphs">SFTL M401 M200 K100 K1</text>
+<defs><clipPath id="annotation-17"><rect x="826.9000000000001" y="1130" width="187.1" height="34" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-17)">
+<text x="920.45" y="1141" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="98.45" lengthAdjust="spacingAndGlyphs">M401: 绿色零位源</text>
+<text x="920.45" y="1156" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="98.45" lengthAdjust="spacingAndGlyphs">M200: 绿色跟踪区</text>
+</g>
+</g>
+<line x1="1010.0" y1="1116" x2="1040" y2="1116" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="7">
+<metadata>[{&quot;record_index&quot;: 21, &quot;source_offset&quot;: 254, &quot;raw_hex&quot;: &quot;03000304900c04&quot;, &quot;step&quot;: 43, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;M12&quot;]}, {&quot;record_index&quot;: 22, &quot;source_offset&quot;: 261, &quot;raw_hex&quot;: &quot;0551090705059092010505902c010504e8640404e80104&quot;, &quot;step&quot;: 44, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;SFTL&quot;, &quot;args&quot;: [&quot;M402&quot;, &quot;M300&quot;, &quot;K100&quot;, &quot;K1&quot;]}]</metadata>
+<text x="25" y="1279" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="8.06" lengthAdjust="spacingAndGlyphs">7</text>
+<line x1="60" y1="1274" x2="72.5" y2="1274" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="0" data-op="LD">
+<title>M12: 100ms移位节拍</title>
+<line x1="72.5" y1="1274" x2="85.5" y2="1274" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="1274" x2="122.5" y2="1274" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="1259" x2="85.5" y2="1289" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="1259" x2="109.5" y2="1289" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="1254" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M12</text>
+<defs><clipPath id="annotation-18"><rect x="66.0" y="1288" width="63" height="34" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-18)">
+<text x="97.5" y="1299" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="56.1" lengthAdjust="spacingAndGlyphs">100ms移位</text>
+<text x="97.5" y="1314" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="22" lengthAdjust="spacingAndGlyphs">节拍</text>
+</g>
+</g>
+<line x1="122.5" y1="1274" x2="135" y2="1274" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="135" data-y="1274">
+<circle cx="135" cy="1274" r="3" fill="#9cdcfe" />
+<text x="142" y="1289" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="135" y1="1274" x2="135" y2="1274" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="1274" x2="820.9" y2="1274" stroke="#cccccc" stroke-width="1.5" />
+<line x1="820.9" y1="1274" x2="830.9000000000001" y2="1274" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="1" data-op="SFTL">
+<title>SFTL M402 M300 K100 K1: M402: 灰色零位源
+M300: 灰色跟踪区</title>
+<line x1="830.9000000000001" y1="1260" x2="830.9000000000001" y2="1288" stroke="#cccccc" stroke-width="2.5" />
+<line x1="830.9000000000001" y1="1260" x2="836.9000000000001" y2="1260" stroke="#cccccc" stroke-width="2.5" />
+<line x1="830.9000000000001" y1="1288" x2="836.9000000000001" y2="1288" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="1260" x2="1010.0" y2="1288" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="1260" x2="1004.0" y2="1260" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="1288" x2="1004.0" y2="1288" stroke="#cccccc" stroke-width="2.5" />
+<text x="920.45" y="1278" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="155.1" lengthAdjust="spacingAndGlyphs">SFTL M402 M300 K100 K1</text>
+<defs><clipPath id="annotation-19"><rect x="826.9000000000001" y="1288" width="187.1" height="34" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-19)">
+<text x="920.45" y="1299" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="98.45" lengthAdjust="spacingAndGlyphs">M402: 灰色零位源</text>
+<text x="920.45" y="1314" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="98.45" lengthAdjust="spacingAndGlyphs">M300: 灰色跟踪区</text>
+</g>
+</g>
+<line x1="1010.0" y1="1274" x2="1040" y2="1274" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="8">
+<metadata>[{&quot;record_index&quot;: 23, &quot;source_offset&quot;: 284, &quot;raw_hex&quot;: &quot;03000304900b04&quot;, &quot;step&quot;: 53, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;M11&quot;]}, {&quot;record_index&quot;: 24, &quot;source_offset&quot;: 291, &quot;raw_hex&quot;: &quot;031a03&quot;, &quot;step&quot;: 54, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPS&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 25, &quot;source_offset&quot;: 294, &quot;raw_hex&quot;: &quot;06400503110604a8000404e80104&quot;, &quot;step&quot;: 55, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;AND&gt;=&quot;, &quot;args&quot;: [&quot;D0&quot;, &quot;K1&quot;]}, {&quot;record_index&quot;: 26, &quot;source_offset&quot;: 308, &quot;raw_hex&quot;: &quot;06400505110604a8000404e80304&quot;, &quot;step&quot;: 60, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;AND&lt;=&quot;, &quot;args&quot;: [&quot;D0&quot;, &quot;K3&quot;]}, {&quot;record_index&quot;: 27, &quot;source_offset&quot;: 322, &quot;raw_hex&quot;: &quot;03230304909604&quot;, &quot;step&quot;: 65, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;SET&quot;, &quot;args&quot;: [&quot;M150&quot;]}, {&quot;record_index&quot;: 28, &quot;source_offset&quot;: 329, &quot;raw_hex&quot;: &quot;031b03&quot;, &quot;step&quot;: 66, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MRD&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 29, &quot;source_offset&quot;: 332, &quot;raw_hex&quot;: &quot;06400503110604a8000404e80404&quot;, &quot;step&quot;: 67, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;AND&gt;=&quot;, &quot;args&quot;: [&quot;D0&quot;, &quot;K4&quot;]}, {&quot;record_index&quot;: 30, &quot;source_offset&quot;: 346, &quot;raw_hex&quot;: &quot;06400505110604a8000404e80604&quot;, &quot;step&quot;: 72, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;AND&lt;=&quot;, &quot;args&quot;: [&quot;D0&quot;, &quot;K6&quot;]}, {&quot;record_index&quot;: 31, &quot;source_offset&quot;: 360, &quot;raw_hex&quot;: &quot;0323030490fa04&quot;, &quot;step&quot;: 77, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;SET&quot;, &quot;args&quot;: [&quot;M250&quot;]}, {&quot;record_index&quot;: 32, &quot;source_offset&quot;: 367, &quot;raw_hex&quot;: &quot;031c03&quot;, &quot;step&quot;: 78, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPP&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 33, &quot;source_offset&quot;: 370, &quot;raw_hex&quot;: &quot;06400503110604a8000404e80704&quot;, &quot;step&quot;: 79, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;AND&gt;=&quot;, &quot;args&quot;: [&quot;D0&quot;, &quot;K7&quot;]}, {&quot;record_index&quot;: 34, &quot;source_offset&quot;: 384, &quot;raw_hex&quot;: &quot;06400505110604a8000404e80904&quot;, &quot;step&quot;: 84, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;AND&lt;=&quot;, &quot;args&quot;: [&quot;D0&quot;, &quot;K9&quot;]}, {&quot;record_index&quot;: 35, &quot;source_offset&quot;: 398, &quot;raw_hex&quot;: &quot;03230305905e0105&quot;, &quot;step&quot;: 89, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;SET&quot;, &quot;args&quot;: [&quot;M350&quot;]}]</metadata>
+<text x="25" y="1437" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="8.06" lengthAdjust="spacingAndGlyphs">8</text>
+<line x1="60" y1="1432" x2="72.5" y2="1432" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="0" data-op="LD">
+<title>M11: 识别上升沿</title>
+<line x1="72.5" y1="1432" x2="85.5" y2="1432" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="1432" x2="122.5" y2="1432" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="1417" x2="85.5" y2="1447" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="1417" x2="109.5" y2="1447" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="1412" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M11</text>
+<defs><clipPath id="annotation-20"><rect x="66.0" y="1446" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-20)">
+<text x="97.5" y="1457" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="55" lengthAdjust="spacingAndGlyphs">识别上升沿</text>
+</g>
+</g>
+<line x1="122.5" y1="1432" x2="135" y2="1432" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="135" data-y="1432">
+<circle cx="135" cy="1432" r="3" fill="#9cdcfe" />
+<text x="142" y="1447" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="135" y1="1432" x2="135" y2="1432" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="1" data-op="MPS" data-anchor="0">
+<text x="143" y="1424" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPS</text>
+</g>
+<line x1="135" y1="1432" x2="135" y2="1517" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="1517" x2="145.0" y2="1517" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="BLOCK_INPUT" data-source-index="2" data-op="AND&gt;=">
+<title>&gt;= D0 K1: D0: 视觉颜色码</title>
+<line x1="145.0" y1="1503" x2="145.0" y2="1531" stroke="#cccccc" stroke-width="2.5" />
+<line x1="145.0" y1="1503" x2="151.0" y2="1503" stroke="#cccccc" stroke-width="2.5" />
+<line x1="145.0" y1="1531" x2="151.0" y2="1531" stroke="#cccccc" stroke-width="2.5" />
+<line x1="240.0" y1="1503" x2="240.0" y2="1531" stroke="#cccccc" stroke-width="2.5" />
+<line x1="240.0" y1="1503" x2="234.0" y2="1503" stroke="#cccccc" stroke-width="2.5" />
+<line x1="240.0" y1="1531" x2="234.0" y2="1531" stroke="#cccccc" stroke-width="2.5" />
+<text x="192.5" y="1521" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="54.56" lengthAdjust="spacingAndGlyphs">&gt;= D0 K1</text>
+<defs><clipPath id="annotation-21"><rect x="141.0" y="1531" width="103" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-21)">
+<text x="192.5" y="1542" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="82.28" lengthAdjust="spacingAndGlyphs">D0: 视觉颜色码</text>
+</g>
+</g>
+<line x1="240.0" y1="1517" x2="250" y2="1517" stroke="#cccccc" stroke-width="1.5" />
+<line x1="250" y1="1517" x2="260.0" y2="1517" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="BLOCK_INPUT" data-source-index="3" data-op="AND&lt;=">
+<title>&lt;= D0 K3: D0: 视觉颜色码</title>
+<line x1="260.0" y1="1503" x2="260.0" y2="1531" stroke="#cccccc" stroke-width="2.5" />
+<line x1="260.0" y1="1503" x2="266.0" y2="1503" stroke="#cccccc" stroke-width="2.5" />
+<line x1="260.0" y1="1531" x2="266.0" y2="1531" stroke="#cccccc" stroke-width="2.5" />
+<line x1="355.0" y1="1503" x2="355.0" y2="1531" stroke="#cccccc" stroke-width="2.5" />
+<line x1="355.0" y1="1503" x2="349.0" y2="1503" stroke="#cccccc" stroke-width="2.5" />
+<line x1="355.0" y1="1531" x2="349.0" y2="1531" stroke="#cccccc" stroke-width="2.5" />
+<text x="307.5" y="1521" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="54.56" lengthAdjust="spacingAndGlyphs">&lt;= D0 K3</text>
+<defs><clipPath id="annotation-22"><rect x="256.0" y="1531" width="103" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-22)">
+<text x="307.5" y="1542" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="82.28" lengthAdjust="spacingAndGlyphs">D0: 视觉颜色码</text>
+</g>
+</g>
+<line x1="355.0" y1="1517" x2="365" y2="1517" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="2" data-x="365" data-y="1517">
+<circle cx="365" cy="1517" r="3" fill="#9cdcfe" />
+<text x="372" y="1532" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A2</text>
+</g>
+<line x1="365" y1="1517" x2="365" y2="1517" stroke="#cccccc" stroke-width="1.5" />
+<line x1="365" y1="1517" x2="885" y2="1517" stroke="#cccccc" stroke-width="1.5" />
+<line x1="885" y1="1517" x2="895.0" y2="1517" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="4" data-op="SET">
+<title>SET M150: M150: 蓝色写入点</title>
+<line x1="895.0" y1="1503" x2="895.0" y2="1531" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="1503" x2="901.0" y2="1503" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="1531" x2="901.0" y2="1531" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="1503" x2="1010.0" y2="1531" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="1503" x2="1004.0" y2="1503" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="1531" x2="1004.0" y2="1531" stroke="#cccccc" stroke-width="2.5" />
+<text x="952.5" y="1521" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="57.09" lengthAdjust="spacingAndGlyphs">SET M150</text>
+<defs><clipPath id="annotation-23"><rect x="891.0" y="1531" width="123" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-23)">
+<text x="952.5" y="1542" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="98.45" lengthAdjust="spacingAndGlyphs">M150: 蓝色写入点</text>
+</g>
+</g>
+<line x1="1010.0" y1="1517" x2="1040" y2="1517" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="1432" x2="135" y2="1602" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="5" data-op="MRD" data-anchor="0">
+<text x="143" y="1594" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MRD</text>
+</g>
+<line x1="135" y1="1602" x2="135" y2="1602" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="1602" x2="145.0" y2="1602" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="BLOCK_INPUT" data-source-index="6" data-op="AND&gt;=">
+<title>&gt;= D0 K4: D0: 视觉颜色码</title>
+<line x1="145.0" y1="1588" x2="145.0" y2="1616" stroke="#cccccc" stroke-width="2.5" />
+<line x1="145.0" y1="1588" x2="151.0" y2="1588" stroke="#cccccc" stroke-width="2.5" />
+<line x1="145.0" y1="1616" x2="151.0" y2="1616" stroke="#cccccc" stroke-width="2.5" />
+<line x1="240.0" y1="1588" x2="240.0" y2="1616" stroke="#cccccc" stroke-width="2.5" />
+<line x1="240.0" y1="1588" x2="234.0" y2="1588" stroke="#cccccc" stroke-width="2.5" />
+<line x1="240.0" y1="1616" x2="234.0" y2="1616" stroke="#cccccc" stroke-width="2.5" />
+<text x="192.5" y="1606" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="54.56" lengthAdjust="spacingAndGlyphs">&gt;= D0 K4</text>
+<defs><clipPath id="annotation-24"><rect x="141.0" y="1616" width="103" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-24)">
+<text x="192.5" y="1627" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="82.28" lengthAdjust="spacingAndGlyphs">D0: 视觉颜色码</text>
+</g>
+</g>
+<line x1="240.0" y1="1602" x2="250" y2="1602" stroke="#cccccc" stroke-width="1.5" />
+<line x1="250" y1="1602" x2="260.0" y2="1602" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="BLOCK_INPUT" data-source-index="7" data-op="AND&lt;=">
+<title>&lt;= D0 K6: D0: 视觉颜色码</title>
+<line x1="260.0" y1="1588" x2="260.0" y2="1616" stroke="#cccccc" stroke-width="2.5" />
+<line x1="260.0" y1="1588" x2="266.0" y2="1588" stroke="#cccccc" stroke-width="2.5" />
+<line x1="260.0" y1="1616" x2="266.0" y2="1616" stroke="#cccccc" stroke-width="2.5" />
+<line x1="355.0" y1="1588" x2="355.0" y2="1616" stroke="#cccccc" stroke-width="2.5" />
+<line x1="355.0" y1="1588" x2="349.0" y2="1588" stroke="#cccccc" stroke-width="2.5" />
+<line x1="355.0" y1="1616" x2="349.0" y2="1616" stroke="#cccccc" stroke-width="2.5" />
+<text x="307.5" y="1606" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="54.56" lengthAdjust="spacingAndGlyphs">&lt;= D0 K6</text>
+<defs><clipPath id="annotation-25"><rect x="256.0" y="1616" width="103" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-25)">
+<text x="307.5" y="1627" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="82.28" lengthAdjust="spacingAndGlyphs">D0: 视觉颜色码</text>
+</g>
+</g>
+<line x1="355.0" y1="1602" x2="365" y2="1602" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="5" data-x="365" data-y="1602">
+<circle cx="365" cy="1602" r="3" fill="#9cdcfe" />
+<text x="372" y="1617" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A5</text>
+</g>
+<line x1="365" y1="1602" x2="365" y2="1602" stroke="#cccccc" stroke-width="1.5" />
+<line x1="365" y1="1602" x2="885" y2="1602" stroke="#cccccc" stroke-width="1.5" />
+<line x1="885" y1="1602" x2="895.0" y2="1602" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="8" data-op="SET">
+<title>SET M250: M250: 绿色写入点</title>
+<line x1="895.0" y1="1588" x2="895.0" y2="1616" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="1588" x2="901.0" y2="1588" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="1616" x2="901.0" y2="1616" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="1588" x2="1010.0" y2="1616" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="1588" x2="1004.0" y2="1588" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="1616" x2="1004.0" y2="1616" stroke="#cccccc" stroke-width="2.5" />
+<text x="952.5" y="1606" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="57.09" lengthAdjust="spacingAndGlyphs">SET M250</text>
+<defs><clipPath id="annotation-26"><rect x="891.0" y="1616" width="123" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-26)">
+<text x="952.5" y="1627" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="98.45" lengthAdjust="spacingAndGlyphs">M250: 绿色写入点</text>
+</g>
+</g>
+<line x1="1010.0" y1="1602" x2="1040" y2="1602" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="1602" x2="135" y2="1687" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="9" data-op="MPP" data-anchor="0">
+<text x="143" y="1679" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPP</text>
+</g>
+<line x1="135" y1="1687" x2="135" y2="1687" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="1687" x2="145.0" y2="1687" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="BLOCK_INPUT" data-source-index="10" data-op="AND&gt;=">
+<title>&gt;= D0 K7: D0: 视觉颜色码</title>
+<line x1="145.0" y1="1673" x2="145.0" y2="1701" stroke="#cccccc" stroke-width="2.5" />
+<line x1="145.0" y1="1673" x2="151.0" y2="1673" stroke="#cccccc" stroke-width="2.5" />
+<line x1="145.0" y1="1701" x2="151.0" y2="1701" stroke="#cccccc" stroke-width="2.5" />
+<line x1="240.0" y1="1673" x2="240.0" y2="1701" stroke="#cccccc" stroke-width="2.5" />
+<line x1="240.0" y1="1673" x2="234.0" y2="1673" stroke="#cccccc" stroke-width="2.5" />
+<line x1="240.0" y1="1701" x2="234.0" y2="1701" stroke="#cccccc" stroke-width="2.5" />
+<text x="192.5" y="1691" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="54.56" lengthAdjust="spacingAndGlyphs">&gt;= D0 K7</text>
+<defs><clipPath id="annotation-27"><rect x="141.0" y="1701" width="103" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-27)">
+<text x="192.5" y="1712" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="82.28" lengthAdjust="spacingAndGlyphs">D0: 视觉颜色码</text>
+</g>
+</g>
+<line x1="240.0" y1="1687" x2="250" y2="1687" stroke="#cccccc" stroke-width="1.5" />
+<line x1="250" y1="1687" x2="260.0" y2="1687" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="BLOCK_INPUT" data-source-index="11" data-op="AND&lt;=">
+<title>&lt;= D0 K9: D0: 视觉颜色码</title>
+<line x1="260.0" y1="1673" x2="260.0" y2="1701" stroke="#cccccc" stroke-width="2.5" />
+<line x1="260.0" y1="1673" x2="266.0" y2="1673" stroke="#cccccc" stroke-width="2.5" />
+<line x1="260.0" y1="1701" x2="266.0" y2="1701" stroke="#cccccc" stroke-width="2.5" />
+<line x1="355.0" y1="1673" x2="355.0" y2="1701" stroke="#cccccc" stroke-width="2.5" />
+<line x1="355.0" y1="1673" x2="349.0" y2="1673" stroke="#cccccc" stroke-width="2.5" />
+<line x1="355.0" y1="1701" x2="349.0" y2="1701" stroke="#cccccc" stroke-width="2.5" />
+<text x="307.5" y="1691" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="54.56" lengthAdjust="spacingAndGlyphs">&lt;= D0 K9</text>
+<defs><clipPath id="annotation-28"><rect x="256.0" y="1701" width="103" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-28)">
+<text x="307.5" y="1712" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="82.28" lengthAdjust="spacingAndGlyphs">D0: 视觉颜色码</text>
+</g>
+</g>
+<line x1="355.0" y1="1687" x2="365" y2="1687" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="8" data-x="365" data-y="1687">
+<circle cx="365" cy="1687" r="3" fill="#9cdcfe" />
+<text x="372" y="1702" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A8</text>
+</g>
+<line x1="365" y1="1687" x2="365" y2="1687" stroke="#cccccc" stroke-width="1.5" />
+<line x1="365" y1="1687" x2="885" y2="1687" stroke="#cccccc" stroke-width="1.5" />
+<line x1="885" y1="1687" x2="895.0" y2="1687" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="12" data-op="SET">
+<title>SET M350: M350: 灰色写入点</title>
+<line x1="895.0" y1="1673" x2="895.0" y2="1701" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="1673" x2="901.0" y2="1673" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="1701" x2="901.0" y2="1701" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="1673" x2="1010.0" y2="1701" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="1673" x2="1004.0" y2="1673" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="1701" x2="1004.0" y2="1701" stroke="#cccccc" stroke-width="2.5" />
+<text x="952.5" y="1691" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="57.09" lengthAdjust="spacingAndGlyphs">SET M350</text>
+<defs><clipPath id="annotation-29"><rect x="891.0" y="1701" width="123" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-29)">
+<text x="952.5" y="1712" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="98.45" lengthAdjust="spacingAndGlyphs">M350: 灰色写入点</text>
+</g>
+</g>
+<line x1="1010.0" y1="1687" x2="1040" y2="1687" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="9">
+<metadata>[{&quot;record_index&quot;: 36, &quot;source_offset&quot;: 406, &quot;raw_hex&quot;: &quot;03000304900004&quot;, &quot;step&quot;: 90, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;M0&quot;]}, {&quot;record_index&quot;: 37, &quot;source_offset&quot;: 413, &quot;raw_hex&quot;: &quot;031a03&quot;, &quot;step&quot;: 91, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPS&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 38, &quot;source_offset&quot;: 416, &quot;raw_hex&quot;: &quot;03000304909004&quot;, &quot;step&quot;: 92, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;M144&quot;]}, {&quot;record_index&quot;: 39, &quot;source_offset&quot;: 423, &quot;raw_hex&quot;: &quot;03060304909c04&quot;, &quot;step&quot;: 93, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OR&quot;, &quot;args&quot;: [&quot;M156&quot;]}, {&quot;record_index&quot;: 40, &quot;source_offset&quot;: 430, &quot;raw_hex&quot;: &quot;031903&quot;, &quot;step&quot;: 94, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;ANB&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 41, &quot;source_offset&quot;: 433, &quot;raw_hex&quot;: &quot;03200304903c04&quot;, &quot;step&quot;: 95, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;M60&quot;]}, {&quot;record_index&quot;: 42, &quot;source_offset&quot;: 440, &quot;raw_hex&quot;: &quot;031b03&quot;, &quot;step&quot;: 96, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MRD&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 43, &quot;source_offset&quot;: 443, &quot;raw_hex&quot;: &quot;0300030490e004&quot;, &quot;step&quot;: 97, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;M224&quot;]}, {&quot;record_index&quot;: 44, &quot;source_offset&quot;: 450, &quot;raw_hex&quot;: &quot;0306030590140105&quot;, &quot;step&quot;: 98, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OR&quot;, &quot;args&quot;: [&quot;M276&quot;]}, {&quot;record_index&quot;: 45, &quot;source_offset&quot;: 458, &quot;raw_hex&quot;: &quot;031903&quot;, &quot;step&quot;: 99, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;ANB&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 46, &quot;source_offset&quot;: 461, &quot;raw_hex&quot;: &quot;03200304903d04&quot;, &quot;step&quot;: 100, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;M61&quot;]}, {&quot;record_index&quot;: 47, &quot;source_offset&quot;: 468, &quot;raw_hex&quot;: &quot;031c03&quot;, &quot;step&quot;: 101, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPP&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 48, &quot;source_offset&quot;: 471, &quot;raw_hex&quot;: &quot;03000305902f0105&quot;, &quot;step&quot;: 102, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;M303&quot;]}, {&quot;record_index&quot;: 49, &quot;source_offset&quot;: 479, &quot;raw_hex&quot;: &quot;03060305908d0105&quot;, &quot;step&quot;: 103, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OR&quot;, &quot;args&quot;: [&quot;M397&quot;]}, {&quot;record_index&quot;: 50, &quot;source_offset&quot;: 487, &quot;raw_hex&quot;: &quot;031903&quot;, &quot;step&quot;: 104, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;ANB&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 51, &quot;source_offset&quot;: 490, &quot;raw_hex&quot;: &quot;03200304903e04&quot;, &quot;step&quot;: 105, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;M62&quot;]}]</metadata>
+<text x="25" y="1847" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="8.06" lengthAdjust="spacingAndGlyphs">9</text>
+<line x1="60" y1="1842" x2="72.5" y2="1842" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="0" data-op="LD">
+<title>M0: 运行标志</title>
+<line x1="72.5" y1="1842" x2="85.5" y2="1842" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="1842" x2="122.5" y2="1842" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="1827" x2="85.5" y2="1857" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="1827" x2="109.5" y2="1857" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="1822" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="19.11" lengthAdjust="spacingAndGlyphs">M0</text>
+<defs><clipPath id="annotation-30"><rect x="66.0" y="1856" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-30)">
+<text x="97.5" y="1867" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="44" lengthAdjust="spacingAndGlyphs">运行标志</text>
+</g>
+</g>
+<line x1="122.5" y1="1842" x2="135" y2="1842" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="135" data-y="1842">
+<circle cx="135" cy="1842" r="3" fill="#9cdcfe" />
+<text x="142" y="1857" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="135" y1="1842" x2="135" y2="1842" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="1" data-op="MPS" data-anchor="0">
+<text x="143" y="1834" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPS</text>
+</g>
+<line x1="135" y1="1842" x2="135" y2="1927" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="1927" x2="147.5" y2="1927" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="2" data-op="LD">
+<title>M144</title>
+<line x1="147.5" y1="1927" x2="160.5" y2="1927" stroke="#cccccc" stroke-width="1.5" />
+<line x1="184.5" y1="1927" x2="197.5" y2="1927" stroke="#cccccc" stroke-width="1.5" />
+<line x1="160.5" y1="1912" x2="160.5" y2="1942" stroke="#cccccc" stroke-width="2.5" />
+<line x1="184.5" y1="1912" x2="184.5" y2="1942" stroke="#cccccc" stroke-width="2.5" />
+<text x="172.5" y="1907" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="35.230000000000004" lengthAdjust="spacingAndGlyphs">M144</text>
+</g>
+<line x1="197.5" y1="1927" x2="210" y2="1927" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="1927" x2="210" y2="1927" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="2012" x2="147.5" y2="2012" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="3" data-op="OR">
+<title>M156</title>
+<line x1="147.5" y1="2012" x2="160.5" y2="2012" stroke="#cccccc" stroke-width="1.5" />
+<line x1="184.5" y1="2012" x2="197.5" y2="2012" stroke="#cccccc" stroke-width="1.5" />
+<line x1="160.5" y1="1997" x2="160.5" y2="2027" stroke="#cccccc" stroke-width="2.5" />
+<line x1="184.5" y1="1997" x2="184.5" y2="2027" stroke="#cccccc" stroke-width="2.5" />
+<text x="172.5" y="1992" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="35.230000000000004" lengthAdjust="spacingAndGlyphs">M156</text>
+</g>
+<line x1="197.5" y1="2012" x2="210" y2="2012" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="2012" x2="210" y2="2012" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="1927" x2="135" y2="2012" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="1927" x2="210" y2="2012" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="2" data-x="210" data-y="1927">
+<circle cx="210" cy="1927" r="3" fill="#9cdcfe" />
+<text x="217" y="1942" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A2</text>
+</g>
+<line x1="210" y1="1927" x2="210" y2="1927" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="1927" x2="930" y2="1927" stroke="#cccccc" stroke-width="1.5" />
+<line x1="930" y1="1927" x2="940.0" y2="1927" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="COIL" data-source-index="5" data-op="OUT">
+<title>M60: 蓝料到站</title>
+<path d="M 959.0 1912 Q 949.0 1927 959.0 1942" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 991.0 1912 Q 1001.0 1927 991.0 1942" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="940.0" y1="1927" x2="954.0" y2="1927" stroke="#cccccc" stroke-width="1.5" />
+<line x1="996.0" y1="1927" x2="1010.0" y2="1927" stroke="#cccccc" stroke-width="1.5" />
+<text x="975.0" y="1931" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M60</text>
+<defs><clipPath id="annotation-31"><rect x="936.0" y="1941" width="78" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-31)">
+<text x="975.0" y="1952" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="44" lengthAdjust="spacingAndGlyphs">蓝料到站</text>
+</g>
+</g>
+<line x1="1010.0" y1="1927" x2="1040" y2="1927" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="1842" x2="135" y2="2097" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="6" data-op="MRD" data-anchor="0">
+<text x="143" y="2089" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MRD</text>
+</g>
+<line x1="135" y1="2097" x2="135" y2="2097" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="2097" x2="147.5" y2="2097" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="7" data-op="LD">
+<title>M224</title>
+<line x1="147.5" y1="2097" x2="160.5" y2="2097" stroke="#cccccc" stroke-width="1.5" />
+<line x1="184.5" y1="2097" x2="197.5" y2="2097" stroke="#cccccc" stroke-width="1.5" />
+<line x1="160.5" y1="2082" x2="160.5" y2="2112" stroke="#cccccc" stroke-width="2.5" />
+<line x1="184.5" y1="2082" x2="184.5" y2="2112" stroke="#cccccc" stroke-width="2.5" />
+<text x="172.5" y="2077" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="35.230000000000004" lengthAdjust="spacingAndGlyphs">M224</text>
+</g>
+<line x1="197.5" y1="2097" x2="210" y2="2097" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="2097" x2="210" y2="2097" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="2182" x2="147.5" y2="2182" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="8" data-op="OR">
+<title>M276</title>
+<line x1="147.5" y1="2182" x2="160.5" y2="2182" stroke="#cccccc" stroke-width="1.5" />
+<line x1="184.5" y1="2182" x2="197.5" y2="2182" stroke="#cccccc" stroke-width="1.5" />
+<line x1="160.5" y1="2167" x2="160.5" y2="2197" stroke="#cccccc" stroke-width="2.5" />
+<line x1="184.5" y1="2167" x2="184.5" y2="2197" stroke="#cccccc" stroke-width="2.5" />
+<text x="172.5" y="2162" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="35.230000000000004" lengthAdjust="spacingAndGlyphs">M276</text>
+</g>
+<line x1="197.5" y1="2182" x2="210" y2="2182" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="2182" x2="210" y2="2182" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="2097" x2="135" y2="2182" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="2097" x2="210" y2="2182" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="5" data-x="210" data-y="2097">
+<circle cx="210" cy="2097" r="3" fill="#9cdcfe" />
+<text x="217" y="2112" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A5</text>
+</g>
+<line x1="210" y1="2097" x2="210" y2="2097" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="2097" x2="930" y2="2097" stroke="#cccccc" stroke-width="1.5" />
+<line x1="930" y1="2097" x2="940.0" y2="2097" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="COIL" data-source-index="10" data-op="OUT">
+<title>M61: 绿料到站</title>
+<path d="M 959.0 2082 Q 949.0 2097 959.0 2112" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 991.0 2082 Q 1001.0 2097 991.0 2112" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="940.0" y1="2097" x2="954.0" y2="2097" stroke="#cccccc" stroke-width="1.5" />
+<line x1="996.0" y1="2097" x2="1010.0" y2="2097" stroke="#cccccc" stroke-width="1.5" />
+<text x="975.0" y="2101" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M61</text>
+<defs><clipPath id="annotation-32"><rect x="936.0" y="2111" width="78" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-32)">
+<text x="975.0" y="2122" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="44" lengthAdjust="spacingAndGlyphs">绿料到站</text>
+</g>
+</g>
+<line x1="1010.0" y1="2097" x2="1040" y2="2097" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="2097" x2="135" y2="2267" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="11" data-op="MPP" data-anchor="0">
+<text x="143" y="2259" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPP</text>
+</g>
+<line x1="135" y1="2267" x2="135" y2="2267" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="2267" x2="147.5" y2="2267" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="12" data-op="LD">
+<title>M303</title>
+<line x1="147.5" y1="2267" x2="160.5" y2="2267" stroke="#cccccc" stroke-width="1.5" />
+<line x1="184.5" y1="2267" x2="197.5" y2="2267" stroke="#cccccc" stroke-width="1.5" />
+<line x1="160.5" y1="2252" x2="160.5" y2="2282" stroke="#cccccc" stroke-width="2.5" />
+<line x1="184.5" y1="2252" x2="184.5" y2="2282" stroke="#cccccc" stroke-width="2.5" />
+<text x="172.5" y="2247" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="35.230000000000004" lengthAdjust="spacingAndGlyphs">M303</text>
+</g>
+<line x1="197.5" y1="2267" x2="210" y2="2267" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="2267" x2="210" y2="2267" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="2352" x2="147.5" y2="2352" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="13" data-op="OR">
+<title>M397</title>
+<line x1="147.5" y1="2352" x2="160.5" y2="2352" stroke="#cccccc" stroke-width="1.5" />
+<line x1="184.5" y1="2352" x2="197.5" y2="2352" stroke="#cccccc" stroke-width="1.5" />
+<line x1="160.5" y1="2337" x2="160.5" y2="2367" stroke="#cccccc" stroke-width="2.5" />
+<line x1="184.5" y1="2337" x2="184.5" y2="2367" stroke="#cccccc" stroke-width="2.5" />
+<text x="172.5" y="2332" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="35.230000000000004" lengthAdjust="spacingAndGlyphs">M397</text>
+</g>
+<line x1="197.5" y1="2352" x2="210" y2="2352" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="2352" x2="210" y2="2352" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="2267" x2="135" y2="2352" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="2267" x2="210" y2="2352" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="8" data-x="210" data-y="2267">
+<circle cx="210" cy="2267" r="3" fill="#9cdcfe" />
+<text x="217" y="2282" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A8</text>
+</g>
+<line x1="210" y1="2267" x2="210" y2="2267" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="2267" x2="930" y2="2267" stroke="#cccccc" stroke-width="1.5" />
+<line x1="930" y1="2267" x2="940.0" y2="2267" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="COIL" data-source-index="15" data-op="OUT">
+<title>M62: 灰料到站</title>
+<path d="M 959.0 2252 Q 949.0 2267 959.0 2282" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 991.0 2252 Q 1001.0 2267 991.0 2282" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="940.0" y1="2267" x2="954.0" y2="2267" stroke="#cccccc" stroke-width="1.5" />
+<line x1="996.0" y1="2267" x2="1010.0" y2="2267" stroke="#cccccc" stroke-width="1.5" />
+<text x="975.0" y="2271" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M62</text>
+<defs><clipPath id="annotation-33"><rect x="936.0" y="2281" width="78" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-33)">
+<text x="975.0" y="2292" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="44" lengthAdjust="spacingAndGlyphs">灰料到站</text>
+</g>
+</g>
+<line x1="1010.0" y1="2267" x2="1040" y2="2267" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="10">
+<metadata>[{&quot;record_index&quot;: 52, &quot;source_offset&quot;: 497, &quot;raw_hex&quot;: &quot;0402020404903c04&quot;, &quot;step&quot;: 106, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LDP&quot;, &quot;args&quot;: [&quot;M60&quot;]}, {&quot;record_index&quot;: 53, &quot;source_offset&quot;: 505, &quot;raw_hex&quot;: &quot;031a03&quot;, &quot;step&quot;: 108, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPS&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 54, &quot;source_offset&quot;: 508, &quot;raw_hex&quot;: &quot;0424020404c20a04&quot;, &quot;step&quot;: 109, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;RST&quot;, &quot;args&quot;: [&quot;T10&quot;]}, {&quot;record_index&quot;: 55, &quot;source_offset&quot;: 516, &quot;raw_hex&quot;: &quot;031c03&quot;, &quot;step&quot;: 111, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPP&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 56, &quot;source_offset&quot;: 519, &quot;raw_hex&quot;: &quot;03230304903204&quot;, &quot;step&quot;: 112, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;SET&quot;, &quot;args&quot;: [&quot;M50&quot;]}]</metadata>
+<text x="25" y="2512" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">10</text>
+<line x1="60" y1="2507" x2="72.5" y2="2507" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="P" data-source-index="0" data-op="LDP">
+<title>M60: 蓝料到站</title>
+<line x1="72.5" y1="2507" x2="85.5" y2="2507" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="2507" x2="122.5" y2="2507" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="2492" x2="85.5" y2="2522" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="2492" x2="109.5" y2="2522" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="2511" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#cccccc" text-anchor="middle" textLength="8.68" lengthAdjust="spacingAndGlyphs">↑</text>
+<text x="97.5" y="2487" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M60</text>
+<defs><clipPath id="annotation-34"><rect x="66.0" y="2521" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-34)">
+<text x="97.5" y="2532" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="44" lengthAdjust="spacingAndGlyphs">蓝料到站</text>
+</g>
+</g>
+<line x1="122.5" y1="2507" x2="135" y2="2507" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="135" data-y="2507">
+<circle cx="135" cy="2507" r="3" fill="#9cdcfe" />
+<text x="142" y="2522" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="135" y1="2507" x2="135" y2="2507" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="1" data-op="MPS" data-anchor="0">
+<text x="143" y="2499" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPS</text>
+</g>
+<line x1="135" y1="2507" x2="135" y2="2507" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="2507" x2="885" y2="2507" stroke="#cccccc" stroke-width="1.5" />
+<line x1="885" y1="2507" x2="895.0" y2="2507" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="2" data-op="RST">
+<title>RST T10: T10: 蓝色动作1s</title>
+<line x1="895.0" y1="2493" x2="895.0" y2="2521" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="2493" x2="901.0" y2="2493" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="2521" x2="901.0" y2="2521" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="2493" x2="1010.0" y2="2521" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="2493" x2="1004.0" y2="2493" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="2521" x2="1004.0" y2="2521" stroke="#cccccc" stroke-width="2.5" />
+<text x="952.5" y="2511" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="47.74" lengthAdjust="spacingAndGlyphs">RST T10</text>
+<defs><clipPath id="annotation-35"><rect x="891.0" y="2521" width="123" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-35)">
+<text x="952.5" y="2532" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="91.74" lengthAdjust="spacingAndGlyphs">T10: 蓝色动作1s</text>
+</g>
+</g>
+<line x1="1010.0" y1="2507" x2="1040" y2="2507" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="2507" x2="135" y2="2592" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="3" data-op="MPP" data-anchor="0">
+<text x="143" y="2584" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPP</text>
+</g>
+<line x1="135" y1="2592" x2="135" y2="2592" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="2592" x2="885" y2="2592" stroke="#cccccc" stroke-width="1.5" />
+<line x1="885" y1="2592" x2="895.0" y2="2592" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="4" data-op="SET">
+<title>SET M50: M50: 蓝色分拣动作</title>
+<line x1="895.0" y1="2578" x2="895.0" y2="2606" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="2578" x2="901.0" y2="2578" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="2606" x2="901.0" y2="2606" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="2578" x2="1010.0" y2="2606" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="2578" x2="1004.0" y2="2578" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="2606" x2="1004.0" y2="2606" stroke="#cccccc" stroke-width="2.5" />
+<text x="952.5" y="2596" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="50.27" lengthAdjust="spacingAndGlyphs">SET M50</text>
+<defs><clipPath id="annotation-36"><rect x="891.0" y="2606" width="123" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-36)">
+<text x="952.5" y="2617" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="102.63" lengthAdjust="spacingAndGlyphs">M50: 蓝色分拣动作</text>
+</g>
+</g>
+<line x1="1010.0" y1="2592" x2="1040" y2="2592" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="11">
+<metadata>[{&quot;record_index&quot;: 57, &quot;source_offset&quot;: 526, &quot;raw_hex&quot;: &quot;03000304c20a04&quot;, &quot;step&quot;: 113, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;T10&quot;]}, {&quot;record_index&quot;: 58, &quot;source_offset&quot;: 533, &quot;raw_hex&quot;: &quot;03240304903204&quot;, &quot;step&quot;: 114, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;RST&quot;, &quot;args&quot;: [&quot;M50&quot;]}]</metadata>
+<text x="25" y="2752" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">11</text>
+<line x1="60" y1="2747" x2="72.5" y2="2747" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="0" data-op="LD">
+<title>T10: 蓝色动作1s</title>
+<line x1="72.5" y1="2747" x2="85.5" y2="2747" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="2747" x2="122.5" y2="2747" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="2732" x2="85.5" y2="2762" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="2732" x2="109.5" y2="2762" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="2727" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="24.18" lengthAdjust="spacingAndGlyphs">T10</text>
+<defs><clipPath id="annotation-37"><rect x="66.0" y="2761" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-37)">
+<text x="97.5" y="2772" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="57.64" lengthAdjust="spacingAndGlyphs">蓝色动作1s</text>
+</g>
+</g>
+<line x1="122.5" y1="2747" x2="135" y2="2747" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="135" data-y="2747">
+<circle cx="135" cy="2747" r="3" fill="#9cdcfe" />
+<text x="142" y="2762" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="135" y1="2747" x2="135" y2="2747" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="2747" x2="885" y2="2747" stroke="#cccccc" stroke-width="1.5" />
+<line x1="885" y1="2747" x2="895.0" y2="2747" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="1" data-op="RST">
+<title>RST M50: M50: 蓝色分拣动作</title>
+<line x1="895.0" y1="2733" x2="895.0" y2="2761" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="2733" x2="901.0" y2="2733" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="2761" x2="901.0" y2="2761" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="2733" x2="1010.0" y2="2761" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="2733" x2="1004.0" y2="2733" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="2761" x2="1004.0" y2="2761" stroke="#cccccc" stroke-width="2.5" />
+<text x="952.5" y="2751" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="50.27" lengthAdjust="spacingAndGlyphs">RST M50</text>
+<defs><clipPath id="annotation-38"><rect x="891.0" y="2761" width="123" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-38)">
+<text x="952.5" y="2772" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="102.63" lengthAdjust="spacingAndGlyphs">M50: 蓝色分拣动作</text>
+</g>
+</g>
+<line x1="1010.0" y1="2747" x2="1040" y2="2747" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="12">
+<metadata>[{&quot;record_index&quot;: 59, &quot;source_offset&quot;: 540, &quot;raw_hex&quot;: &quot;03000304900004&quot;, &quot;step&quot;: 115, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;M0&quot;]}, {&quot;record_index&quot;: 60, &quot;source_offset&quot;: 547, &quot;raw_hex&quot;: &quot;030c0304903204&quot;, &quot;step&quot;: 116, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;AND&quot;, &quot;args&quot;: [&quot;M50&quot;]}, {&quot;record_index&quot;: 61, &quot;source_offset&quot;: 554, &quot;raw_hex&quot;: &quot;031a03&quot;, &quot;step&quot;: 117, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPS&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 62, &quot;source_offset&quot;: 557, &quot;raw_hex&quot;: &quot;0421030404c20a0404e80a04&quot;, &quot;step&quot;: 118, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;T10&quot;, &quot;K10&quot;]}, {&quot;record_index&quot;: 63, &quot;source_offset&quot;: 569, &quot;raw_hex&quot;: &quot;031b03&quot;, &quot;step&quot;: 121, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MRD&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 64, &quot;source_offset&quot;: 572, &quot;raw_hex&quot;: &quot;032003049d0304&quot;, &quot;step&quot;: 122, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;Y3&quot;]}, {&quot;record_index&quot;: 65, &quot;source_offset&quot;: 579, &quot;raw_hex&quot;: &quot;031c03&quot;, &quot;step&quot;: 123, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPP&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 66, &quot;source_offset&quot;: 582, &quot;raw_hex&quot;: &quot;032003049d0404&quot;, &quot;step&quot;: 124, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;Y4&quot;]}]</metadata>
+<text x="25" y="2907" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">12</text>
+<line x1="60" y1="2902" x2="72.5" y2="2902" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="0" data-op="LD">
+<title>M0: 运行标志</title>
+<line x1="72.5" y1="2902" x2="85.5" y2="2902" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="2902" x2="122.5" y2="2902" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="2887" x2="85.5" y2="2917" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="2887" x2="109.5" y2="2917" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="2882" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="19.11" lengthAdjust="spacingAndGlyphs">M0</text>
+<defs><clipPath id="annotation-39"><rect x="66.0" y="2916" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-39)">
+<text x="97.5" y="2927" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="44" lengthAdjust="spacingAndGlyphs">运行标志</text>
+</g>
+</g>
+<line x1="122.5" y1="2902" x2="135" y2="2902" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="2902" x2="147.5" y2="2902" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="1" data-op="AND">
+<title>M50: 蓝色分拣动作</title>
+<line x1="147.5" y1="2902" x2="160.5" y2="2902" stroke="#cccccc" stroke-width="1.5" />
+<line x1="184.5" y1="2902" x2="197.5" y2="2902" stroke="#cccccc" stroke-width="1.5" />
+<line x1="160.5" y1="2887" x2="160.5" y2="2917" stroke="#cccccc" stroke-width="2.5" />
+<line x1="184.5" y1="2887" x2="184.5" y2="2917" stroke="#cccccc" stroke-width="2.5" />
+<text x="172.5" y="2882" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M50</text>
+<defs><clipPath id="annotation-40"><rect x="141.0" y="2916" width="63" height="34" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-40)">
+<text x="172.5" y="2927" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="55" lengthAdjust="spacingAndGlyphs">蓝色分拣动</text>
+<text x="172.5" y="2942" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="11" lengthAdjust="spacingAndGlyphs">作</text>
+</g>
+</g>
+<line x1="197.5" y1="2902" x2="210" y2="2902" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="210" data-y="2902">
+<circle cx="210" cy="2902" r="3" fill="#9cdcfe" />
+<text x="217" y="2917" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="210" y1="2902" x2="210" y2="2902" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="2" data-op="MPS" data-anchor="0">
+<text x="218" y="2894" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPS</text>
+</g>
+<line x1="210" y1="2902" x2="210" y2="2902" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="2902" x2="895.36" y2="2902" stroke="#cccccc" stroke-width="1.5" />
+<line x1="895.36" y1="2902" x2="905.3599999999999" y2="2902" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="TIMER" data-source-index="3" data-op="OUT">
+<title>T10: 蓝色动作1s</title>
+<path d="M 941.68 2887 Q 931.68 2902 941.68 2917" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 973.68 2887 Q 983.68 2902 973.68 2917" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="905.3599999999999" y1="2902" x2="936.68" y2="2902" stroke="#cccccc" stroke-width="1.5" />
+<line x1="978.68" y1="2902" x2="1010.0" y2="2902" stroke="#cccccc" stroke-width="1.5" />
+<text x="957.68" y="2906" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="24.18" lengthAdjust="spacingAndGlyphs">T10</text>
+<text x="979.68" y="2892" font-family="Arial, sans-serif" font-weight="bold" font-size="12" fill="#cccccc" text-anchor="start" textLength="22.32" lengthAdjust="spacingAndGlyphs">K10</text>
+<defs><clipPath id="annotation-41"><rect x="901.3599999999999" y="2916" width="112.64" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-41)">
+<text x="957.68" y="2927" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="57.64" lengthAdjust="spacingAndGlyphs">蓝色动作1s</text>
+</g>
+</g>
+<line x1="1010.0" y1="2902" x2="1040" y2="2902" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="2902" x2="210" y2="2990" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="4" data-op="MRD" data-anchor="0">
+<text x="218" y="2982" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MRD</text>
+</g>
+<line x1="210" y1="2990" x2="210" y2="2990" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="2990" x2="930" y2="2990" stroke="#cccccc" stroke-width="1.5" />
+<line x1="930" y1="2990" x2="940.0" y2="2990" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="COIL" data-source-index="5" data-op="OUT">
+<title>Y3: 蓝色转向机构</title>
+<path d="M 959.0 2975 Q 949.0 2990 959.0 3005" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 991.0 2975 Q 1001.0 2990 991.0 3005" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="940.0" y1="2990" x2="954.0" y2="2990" stroke="#cccccc" stroke-width="1.5" />
+<line x1="996.0" y1="2990" x2="1010.0" y2="2990" stroke="#cccccc" stroke-width="1.5" />
+<text x="975.0" y="2994" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">Y3</text>
+<defs><clipPath id="annotation-42"><rect x="936.0" y="3004" width="78" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-42)">
+<text x="975.0" y="3015" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="66" lengthAdjust="spacingAndGlyphs">蓝色转向机构</text>
+</g>
+</g>
+<line x1="1010.0" y1="2990" x2="1040" y2="2990" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="2990" x2="210" y2="3075" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="6" data-op="MPP" data-anchor="0">
+<text x="218" y="3067" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPP</text>
+</g>
+<line x1="210" y1="3075" x2="210" y2="3075" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="3075" x2="930" y2="3075" stroke="#cccccc" stroke-width="1.5" />
+<line x1="930" y1="3075" x2="940.0" y2="3075" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="COIL" data-source-index="7" data-op="OUT">
+<title>Y4: 蓝色分拣皮带</title>
+<path d="M 959.0 3060 Q 949.0 3075 959.0 3090" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 991.0 3060 Q 1001.0 3075 991.0 3090" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="940.0" y1="3075" x2="954.0" y2="3075" stroke="#cccccc" stroke-width="1.5" />
+<line x1="996.0" y1="3075" x2="1010.0" y2="3075" stroke="#cccccc" stroke-width="1.5" />
+<text x="975.0" y="3079" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">Y4</text>
+<defs><clipPath id="annotation-43"><rect x="936.0" y="3089" width="78" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-43)">
+<text x="975.0" y="3100" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="66" lengthAdjust="spacingAndGlyphs">蓝色分拣皮带</text>
+</g>
+</g>
+<line x1="1010.0" y1="3075" x2="1040" y2="3075" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="13">
+<metadata>[{&quot;record_index&quot;: 67, &quot;source_offset&quot;: 589, &quot;raw_hex&quot;: &quot;0402020404903d04&quot;, &quot;step&quot;: 125, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LDP&quot;, &quot;args&quot;: [&quot;M61&quot;]}, {&quot;record_index&quot;: 68, &quot;source_offset&quot;: 597, &quot;raw_hex&quot;: &quot;031a03&quot;, &quot;step&quot;: 127, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPS&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 69, &quot;source_offset&quot;: 600, &quot;raw_hex&quot;: &quot;0424020404c20b04&quot;, &quot;step&quot;: 128, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;RST&quot;, &quot;args&quot;: [&quot;T11&quot;]}, {&quot;record_index&quot;: 70, &quot;source_offset&quot;: 608, &quot;raw_hex&quot;: &quot;031c03&quot;, &quot;step&quot;: 130, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPP&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 71, &quot;source_offset&quot;: 611, &quot;raw_hex&quot;: &quot;03230304903304&quot;, &quot;step&quot;: 131, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;SET&quot;, &quot;args&quot;: [&quot;M51&quot;]}]</metadata>
+<text x="25" y="3235" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">13</text>
+<line x1="60" y1="3230" x2="72.5" y2="3230" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="P" data-source-index="0" data-op="LDP">
+<title>M61: 绿料到站</title>
+<line x1="72.5" y1="3230" x2="85.5" y2="3230" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="3230" x2="122.5" y2="3230" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="3215" x2="85.5" y2="3245" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="3215" x2="109.5" y2="3245" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="3234" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#cccccc" text-anchor="middle" textLength="8.68" lengthAdjust="spacingAndGlyphs">↑</text>
+<text x="97.5" y="3210" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M61</text>
+<defs><clipPath id="annotation-44"><rect x="66.0" y="3244" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-44)">
+<text x="97.5" y="3255" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="44" lengthAdjust="spacingAndGlyphs">绿料到站</text>
+</g>
+</g>
+<line x1="122.5" y1="3230" x2="135" y2="3230" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="135" data-y="3230">
+<circle cx="135" cy="3230" r="3" fill="#9cdcfe" />
+<text x="142" y="3245" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="135" y1="3230" x2="135" y2="3230" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="1" data-op="MPS" data-anchor="0">
+<text x="143" y="3222" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPS</text>
+</g>
+<line x1="135" y1="3230" x2="135" y2="3230" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="3230" x2="885" y2="3230" stroke="#cccccc" stroke-width="1.5" />
+<line x1="885" y1="3230" x2="895.0" y2="3230" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="2" data-op="RST">
+<title>RST T11: T11: 绿色动作1s</title>
+<line x1="895.0" y1="3216" x2="895.0" y2="3244" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="3216" x2="901.0" y2="3216" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="3244" x2="901.0" y2="3244" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="3216" x2="1010.0" y2="3244" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="3216" x2="1004.0" y2="3216" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="3244" x2="1004.0" y2="3244" stroke="#cccccc" stroke-width="2.5" />
+<text x="952.5" y="3234" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="47.74" lengthAdjust="spacingAndGlyphs">RST T11</text>
+<defs><clipPath id="annotation-45"><rect x="891.0" y="3244" width="123" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-45)">
+<text x="952.5" y="3255" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="91.74" lengthAdjust="spacingAndGlyphs">T11: 绿色动作1s</text>
+</g>
+</g>
+<line x1="1010.0" y1="3230" x2="1040" y2="3230" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="3230" x2="135" y2="3315" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="3" data-op="MPP" data-anchor="0">
+<text x="143" y="3307" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPP</text>
+</g>
+<line x1="135" y1="3315" x2="135" y2="3315" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="3315" x2="885" y2="3315" stroke="#cccccc" stroke-width="1.5" />
+<line x1="885" y1="3315" x2="895.0" y2="3315" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="4" data-op="SET">
+<title>SET M51: M51: 绿色分拣动作</title>
+<line x1="895.0" y1="3301" x2="895.0" y2="3329" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="3301" x2="901.0" y2="3301" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="3329" x2="901.0" y2="3329" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="3301" x2="1010.0" y2="3329" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="3301" x2="1004.0" y2="3301" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="3329" x2="1004.0" y2="3329" stroke="#cccccc" stroke-width="2.5" />
+<text x="952.5" y="3319" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="50.27" lengthAdjust="spacingAndGlyphs">SET M51</text>
+<defs><clipPath id="annotation-46"><rect x="891.0" y="3329" width="123" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-46)">
+<text x="952.5" y="3340" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="102.63" lengthAdjust="spacingAndGlyphs">M51: 绿色分拣动作</text>
+</g>
+</g>
+<line x1="1010.0" y1="3315" x2="1040" y2="3315" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="14">
+<metadata>[{&quot;record_index&quot;: 72, &quot;source_offset&quot;: 618, &quot;raw_hex&quot;: &quot;03000304c20b04&quot;, &quot;step&quot;: 132, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;T11&quot;]}, {&quot;record_index&quot;: 73, &quot;source_offset&quot;: 625, &quot;raw_hex&quot;: &quot;03240304903304&quot;, &quot;step&quot;: 133, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;RST&quot;, &quot;args&quot;: [&quot;M51&quot;]}]</metadata>
+<text x="25" y="3475" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">14</text>
+<line x1="60" y1="3470" x2="72.5" y2="3470" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="0" data-op="LD">
+<title>T11: 绿色动作1s</title>
+<line x1="72.5" y1="3470" x2="85.5" y2="3470" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="3470" x2="122.5" y2="3470" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="3455" x2="85.5" y2="3485" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="3455" x2="109.5" y2="3485" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="3450" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="24.18" lengthAdjust="spacingAndGlyphs">T11</text>
+<defs><clipPath id="annotation-47"><rect x="66.0" y="3484" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-47)">
+<text x="97.5" y="3495" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="57.64" lengthAdjust="spacingAndGlyphs">绿色动作1s</text>
+</g>
+</g>
+<line x1="122.5" y1="3470" x2="135" y2="3470" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="135" data-y="3470">
+<circle cx="135" cy="3470" r="3" fill="#9cdcfe" />
+<text x="142" y="3485" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="135" y1="3470" x2="135" y2="3470" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="3470" x2="885" y2="3470" stroke="#cccccc" stroke-width="1.5" />
+<line x1="885" y1="3470" x2="895.0" y2="3470" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="1" data-op="RST">
+<title>RST M51: M51: 绿色分拣动作</title>
+<line x1="895.0" y1="3456" x2="895.0" y2="3484" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="3456" x2="901.0" y2="3456" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="3484" x2="901.0" y2="3484" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="3456" x2="1010.0" y2="3484" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="3456" x2="1004.0" y2="3456" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="3484" x2="1004.0" y2="3484" stroke="#cccccc" stroke-width="2.5" />
+<text x="952.5" y="3474" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="50.27" lengthAdjust="spacingAndGlyphs">RST M51</text>
+<defs><clipPath id="annotation-48"><rect x="891.0" y="3484" width="123" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-48)">
+<text x="952.5" y="3495" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="102.63" lengthAdjust="spacingAndGlyphs">M51: 绿色分拣动作</text>
+</g>
+</g>
+<line x1="1010.0" y1="3470" x2="1040" y2="3470" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="15">
+<metadata>[{&quot;record_index&quot;: 74, &quot;source_offset&quot;: 632, &quot;raw_hex&quot;: &quot;03000304900004&quot;, &quot;step&quot;: 134, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;M0&quot;]}, {&quot;record_index&quot;: 75, &quot;source_offset&quot;: 639, &quot;raw_hex&quot;: &quot;030c0304903304&quot;, &quot;step&quot;: 135, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;AND&quot;, &quot;args&quot;: [&quot;M51&quot;]}, {&quot;record_index&quot;: 76, &quot;source_offset&quot;: 646, &quot;raw_hex&quot;: &quot;031a03&quot;, &quot;step&quot;: 136, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPS&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 77, &quot;source_offset&quot;: 649, &quot;raw_hex&quot;: &quot;0421030404c20b0404e80a04&quot;, &quot;step&quot;: 137, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;T11&quot;, &quot;K10&quot;]}, {&quot;record_index&quot;: 78, &quot;source_offset&quot;: 661, &quot;raw_hex&quot;: &quot;031b03&quot;, &quot;step&quot;: 140, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MRD&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 79, &quot;source_offset&quot;: 664, &quot;raw_hex&quot;: &quot;032003049d0504&quot;, &quot;step&quot;: 141, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;Y5&quot;]}, {&quot;record_index&quot;: 80, &quot;source_offset&quot;: 671, &quot;raw_hex&quot;: &quot;031c03&quot;, &quot;step&quot;: 142, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPP&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 81, &quot;source_offset&quot;: 674, &quot;raw_hex&quot;: &quot;032003049d0604&quot;, &quot;step&quot;: 143, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;Y6&quot;]}]</metadata>
+<text x="25" y="3630" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">15</text>
+<line x1="60" y1="3625" x2="72.5" y2="3625" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="0" data-op="LD">
+<title>M0: 运行标志</title>
+<line x1="72.5" y1="3625" x2="85.5" y2="3625" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="3625" x2="122.5" y2="3625" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="3610" x2="85.5" y2="3640" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="3610" x2="109.5" y2="3640" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="3605" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="19.11" lengthAdjust="spacingAndGlyphs">M0</text>
+<defs><clipPath id="annotation-49"><rect x="66.0" y="3639" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-49)">
+<text x="97.5" y="3650" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="44" lengthAdjust="spacingAndGlyphs">运行标志</text>
+</g>
+</g>
+<line x1="122.5" y1="3625" x2="135" y2="3625" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="3625" x2="147.5" y2="3625" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="1" data-op="AND">
+<title>M51: 绿色分拣动作</title>
+<line x1="147.5" y1="3625" x2="160.5" y2="3625" stroke="#cccccc" stroke-width="1.5" />
+<line x1="184.5" y1="3625" x2="197.5" y2="3625" stroke="#cccccc" stroke-width="1.5" />
+<line x1="160.5" y1="3610" x2="160.5" y2="3640" stroke="#cccccc" stroke-width="2.5" />
+<line x1="184.5" y1="3610" x2="184.5" y2="3640" stroke="#cccccc" stroke-width="2.5" />
+<text x="172.5" y="3605" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M51</text>
+<defs><clipPath id="annotation-50"><rect x="141.0" y="3639" width="63" height="34" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-50)">
+<text x="172.5" y="3650" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="55" lengthAdjust="spacingAndGlyphs">绿色分拣动</text>
+<text x="172.5" y="3665" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="11" lengthAdjust="spacingAndGlyphs">作</text>
+</g>
+</g>
+<line x1="197.5" y1="3625" x2="210" y2="3625" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="210" data-y="3625">
+<circle cx="210" cy="3625" r="3" fill="#9cdcfe" />
+<text x="217" y="3640" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="210" y1="3625" x2="210" y2="3625" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="2" data-op="MPS" data-anchor="0">
+<text x="218" y="3617" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPS</text>
+</g>
+<line x1="210" y1="3625" x2="210" y2="3625" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="3625" x2="895.36" y2="3625" stroke="#cccccc" stroke-width="1.5" />
+<line x1="895.36" y1="3625" x2="905.3599999999999" y2="3625" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="TIMER" data-source-index="3" data-op="OUT">
+<title>T11: 绿色动作1s</title>
+<path d="M 941.68 3610 Q 931.68 3625 941.68 3640" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 973.68 3610 Q 983.68 3625 973.68 3640" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="905.3599999999999" y1="3625" x2="936.68" y2="3625" stroke="#cccccc" stroke-width="1.5" />
+<line x1="978.68" y1="3625" x2="1010.0" y2="3625" stroke="#cccccc" stroke-width="1.5" />
+<text x="957.68" y="3629" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="24.18" lengthAdjust="spacingAndGlyphs">T11</text>
+<text x="979.68" y="3615" font-family="Arial, sans-serif" font-weight="bold" font-size="12" fill="#cccccc" text-anchor="start" textLength="22.32" lengthAdjust="spacingAndGlyphs">K10</text>
+<defs><clipPath id="annotation-51"><rect x="901.3599999999999" y="3639" width="112.64" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-51)">
+<text x="957.68" y="3650" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="57.64" lengthAdjust="spacingAndGlyphs">绿色动作1s</text>
+</g>
+</g>
+<line x1="1010.0" y1="3625" x2="1040" y2="3625" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="3625" x2="210" y2="3713" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="4" data-op="MRD" data-anchor="0">
+<text x="218" y="3705" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MRD</text>
+</g>
+<line x1="210" y1="3713" x2="210" y2="3713" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="3713" x2="930" y2="3713" stroke="#cccccc" stroke-width="1.5" />
+<line x1="930" y1="3713" x2="940.0" y2="3713" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="COIL" data-source-index="5" data-op="OUT">
+<title>Y5: 绿色转向机构</title>
+<path d="M 959.0 3698 Q 949.0 3713 959.0 3728" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 991.0 3698 Q 1001.0 3713 991.0 3728" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="940.0" y1="3713" x2="954.0" y2="3713" stroke="#cccccc" stroke-width="1.5" />
+<line x1="996.0" y1="3713" x2="1010.0" y2="3713" stroke="#cccccc" stroke-width="1.5" />
+<text x="975.0" y="3717" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">Y5</text>
+<defs><clipPath id="annotation-52"><rect x="936.0" y="3727" width="78" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-52)">
+<text x="975.0" y="3738" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="66" lengthAdjust="spacingAndGlyphs">绿色转向机构</text>
+</g>
+</g>
+<line x1="1010.0" y1="3713" x2="1040" y2="3713" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="3713" x2="210" y2="3798" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="6" data-op="MPP" data-anchor="0">
+<text x="218" y="3790" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPP</text>
+</g>
+<line x1="210" y1="3798" x2="210" y2="3798" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="3798" x2="930" y2="3798" stroke="#cccccc" stroke-width="1.5" />
+<line x1="930" y1="3798" x2="940.0" y2="3798" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="COIL" data-source-index="7" data-op="OUT">
+<title>Y6: 绿色分拣皮带</title>
+<path d="M 959.0 3783 Q 949.0 3798 959.0 3813" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 991.0 3783 Q 1001.0 3798 991.0 3813" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="940.0" y1="3798" x2="954.0" y2="3798" stroke="#cccccc" stroke-width="1.5" />
+<line x1="996.0" y1="3798" x2="1010.0" y2="3798" stroke="#cccccc" stroke-width="1.5" />
+<text x="975.0" y="3802" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">Y6</text>
+<defs><clipPath id="annotation-53"><rect x="936.0" y="3812" width="78" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-53)">
+<text x="975.0" y="3823" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="66" lengthAdjust="spacingAndGlyphs">绿色分拣皮带</text>
+</g>
+</g>
+<line x1="1010.0" y1="3798" x2="1040" y2="3798" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="16">
+<metadata>[{&quot;record_index&quot;: 82, &quot;source_offset&quot;: 681, &quot;raw_hex&quot;: &quot;0402020404903e04&quot;, &quot;step&quot;: 144, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LDP&quot;, &quot;args&quot;: [&quot;M62&quot;]}, {&quot;record_index&quot;: 83, &quot;source_offset&quot;: 689, &quot;raw_hex&quot;: &quot;031a03&quot;, &quot;step&quot;: 146, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPS&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 84, &quot;source_offset&quot;: 692, &quot;raw_hex&quot;: &quot;0424020404c20c04&quot;, &quot;step&quot;: 147, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;RST&quot;, &quot;args&quot;: [&quot;T12&quot;]}, {&quot;record_index&quot;: 85, &quot;source_offset&quot;: 700, &quot;raw_hex&quot;: &quot;031c03&quot;, &quot;step&quot;: 149, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPP&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 86, &quot;source_offset&quot;: 703, &quot;raw_hex&quot;: &quot;03230304903404&quot;, &quot;step&quot;: 150, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;SET&quot;, &quot;args&quot;: [&quot;M52&quot;]}]</metadata>
+<text x="25" y="3958" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">16</text>
+<line x1="60" y1="3953" x2="72.5" y2="3953" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="P" data-source-index="0" data-op="LDP">
+<title>M62: 灰料到站</title>
+<line x1="72.5" y1="3953" x2="85.5" y2="3953" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="3953" x2="122.5" y2="3953" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="3938" x2="85.5" y2="3968" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="3938" x2="109.5" y2="3968" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="3957" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#cccccc" text-anchor="middle" textLength="8.68" lengthAdjust="spacingAndGlyphs">↑</text>
+<text x="97.5" y="3933" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M62</text>
+<defs><clipPath id="annotation-54"><rect x="66.0" y="3967" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-54)">
+<text x="97.5" y="3978" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="44" lengthAdjust="spacingAndGlyphs">灰料到站</text>
+</g>
+</g>
+<line x1="122.5" y1="3953" x2="135" y2="3953" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="135" data-y="3953">
+<circle cx="135" cy="3953" r="3" fill="#9cdcfe" />
+<text x="142" y="3968" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="135" y1="3953" x2="135" y2="3953" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="1" data-op="MPS" data-anchor="0">
+<text x="143" y="3945" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPS</text>
+</g>
+<line x1="135" y1="3953" x2="135" y2="3953" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="3953" x2="885" y2="3953" stroke="#cccccc" stroke-width="1.5" />
+<line x1="885" y1="3953" x2="895.0" y2="3953" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="2" data-op="RST">
+<title>RST T12: T12: 灰色动作1s</title>
+<line x1="895.0" y1="3939" x2="895.0" y2="3967" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="3939" x2="901.0" y2="3939" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="3967" x2="901.0" y2="3967" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="3939" x2="1010.0" y2="3967" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="3939" x2="1004.0" y2="3939" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="3967" x2="1004.0" y2="3967" stroke="#cccccc" stroke-width="2.5" />
+<text x="952.5" y="3957" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="47.74" lengthAdjust="spacingAndGlyphs">RST T12</text>
+<defs><clipPath id="annotation-55"><rect x="891.0" y="3967" width="123" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-55)">
+<text x="952.5" y="3978" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="91.74" lengthAdjust="spacingAndGlyphs">T12: 灰色动作1s</text>
+</g>
+</g>
+<line x1="1010.0" y1="3953" x2="1040" y2="3953" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="3953" x2="135" y2="4038" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="3" data-op="MPP" data-anchor="0">
+<text x="143" y="4030" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPP</text>
+</g>
+<line x1="135" y1="4038" x2="135" y2="4038" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="4038" x2="885" y2="4038" stroke="#cccccc" stroke-width="1.5" />
+<line x1="885" y1="4038" x2="895.0" y2="4038" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="4" data-op="SET">
+<title>SET M52: M52: 灰色分拣动作</title>
+<line x1="895.0" y1="4024" x2="895.0" y2="4052" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="4024" x2="901.0" y2="4024" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="4052" x2="901.0" y2="4052" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="4024" x2="1010.0" y2="4052" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="4024" x2="1004.0" y2="4024" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="4052" x2="1004.0" y2="4052" stroke="#cccccc" stroke-width="2.5" />
+<text x="952.5" y="4042" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="50.27" lengthAdjust="spacingAndGlyphs">SET M52</text>
+<defs><clipPath id="annotation-56"><rect x="891.0" y="4052" width="123" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-56)">
+<text x="952.5" y="4063" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="102.63" lengthAdjust="spacingAndGlyphs">M52: 灰色分拣动作</text>
+</g>
+</g>
+<line x1="1010.0" y1="4038" x2="1040" y2="4038" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="17">
+<metadata>[{&quot;record_index&quot;: 87, &quot;source_offset&quot;: 710, &quot;raw_hex&quot;: &quot;03000304c20c04&quot;, &quot;step&quot;: 151, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;T12&quot;]}, {&quot;record_index&quot;: 88, &quot;source_offset&quot;: 717, &quot;raw_hex&quot;: &quot;03240304903404&quot;, &quot;step&quot;: 152, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;RST&quot;, &quot;args&quot;: [&quot;M52&quot;]}]</metadata>
+<text x="25" y="4198" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">17</text>
+<line x1="60" y1="4193" x2="72.5" y2="4193" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="0" data-op="LD">
+<title>T12: 灰色动作1s</title>
+<line x1="72.5" y1="4193" x2="85.5" y2="4193" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="4193" x2="122.5" y2="4193" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="4178" x2="85.5" y2="4208" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="4178" x2="109.5" y2="4208" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="4173" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="24.18" lengthAdjust="spacingAndGlyphs">T12</text>
+<defs><clipPath id="annotation-57"><rect x="66.0" y="4207" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-57)">
+<text x="97.5" y="4218" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="57.64" lengthAdjust="spacingAndGlyphs">灰色动作1s</text>
+</g>
+</g>
+<line x1="122.5" y1="4193" x2="135" y2="4193" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="135" data-y="4193">
+<circle cx="135" cy="4193" r="3" fill="#9cdcfe" />
+<text x="142" y="4208" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="135" y1="4193" x2="135" y2="4193" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="4193" x2="885" y2="4193" stroke="#cccccc" stroke-width="1.5" />
+<line x1="885" y1="4193" x2="895.0" y2="4193" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="1" data-op="RST">
+<title>RST M52: M52: 灰色分拣动作</title>
+<line x1="895.0" y1="4179" x2="895.0" y2="4207" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="4179" x2="901.0" y2="4179" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="4207" x2="901.0" y2="4207" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="4179" x2="1010.0" y2="4207" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="4179" x2="1004.0" y2="4179" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="4207" x2="1004.0" y2="4207" stroke="#cccccc" stroke-width="2.5" />
+<text x="952.5" y="4197" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="50.27" lengthAdjust="spacingAndGlyphs">RST M52</text>
+<defs><clipPath id="annotation-58"><rect x="891.0" y="4207" width="123" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-58)">
+<text x="952.5" y="4218" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="102.63" lengthAdjust="spacingAndGlyphs">M52: 灰色分拣动作</text>
+</g>
+</g>
+<line x1="1010.0" y1="4193" x2="1040" y2="4193" stroke="#cccccc" stroke-width="1.5" />
+</g>
+<g class="source-network" data-network="18">
+<metadata>[{&quot;record_index&quot;: 89, &quot;source_offset&quot;: 724, &quot;raw_hex&quot;: &quot;03000304900004&quot;, &quot;step&quot;: 153, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;LD&quot;, &quot;args&quot;: [&quot;M0&quot;]}, {&quot;record_index&quot;: 90, &quot;source_offset&quot;: 731, &quot;raw_hex&quot;: &quot;030c0304903404&quot;, &quot;step&quot;: 154, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;AND&quot;, &quot;args&quot;: [&quot;M52&quot;]}, {&quot;record_index&quot;: 91, &quot;source_offset&quot;: 738, &quot;raw_hex&quot;: &quot;031a03&quot;, &quot;step&quot;: 155, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPS&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 92, &quot;source_offset&quot;: 741, &quot;raw_hex&quot;: &quot;0421030404c20c0404e80a04&quot;, &quot;step&quot;: 156, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;T12&quot;, &quot;K10&quot;]}, {&quot;record_index&quot;: 93, &quot;source_offset&quot;: 753, &quot;raw_hex&quot;: &quot;031b03&quot;, &quot;step&quot;: 159, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MRD&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 94, &quot;source_offset&quot;: 756, &quot;raw_hex&quot;: &quot;032003049d0704&quot;, &quot;step&quot;: 160, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;Y7&quot;]}, {&quot;record_index&quot;: 95, &quot;source_offset&quot;: 763, &quot;raw_hex&quot;: &quot;031c03&quot;, &quot;step&quot;: 161, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;MPP&quot;, &quot;args&quot;: []}, {&quot;record_index&quot;: 96, &quot;source_offset&quot;: 766, &quot;raw_hex&quot;: &quot;032003049d0804&quot;, &quot;step&quot;: 162, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;OUT&quot;, &quot;args&quot;: [&quot;Y10&quot;]}, {&quot;record_index&quot;: 97, &quot;source_offset&quot;: 773, &quot;raw_hex&quot;: &quot;033403&quot;, &quot;step&quot;: 163, &quot;kind&quot;: &quot;instruction&quot;, &quot;op&quot;: &quot;END&quot;, &quot;args&quot;: []}]</metadata>
+<text x="25" y="4353" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">18</text>
+<line x1="60" y1="4348" x2="72.5" y2="4348" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="0" data-op="LD">
+<title>M0: 运行标志</title>
+<line x1="72.5" y1="4348" x2="85.5" y2="4348" stroke="#cccccc" stroke-width="1.5" />
+<line x1="109.5" y1="4348" x2="122.5" y2="4348" stroke="#cccccc" stroke-width="1.5" />
+<line x1="85.5" y1="4333" x2="85.5" y2="4363" stroke="#cccccc" stroke-width="2.5" />
+<line x1="109.5" y1="4333" x2="109.5" y2="4363" stroke="#cccccc" stroke-width="2.5" />
+<text x="97.5" y="4328" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="19.11" lengthAdjust="spacingAndGlyphs">M0</text>
+<defs><clipPath id="annotation-59"><rect x="66.0" y="4362" width="63" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-59)">
+<text x="97.5" y="4373" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="44" lengthAdjust="spacingAndGlyphs">运行标志</text>
+</g>
+</g>
+<line x1="122.5" y1="4348" x2="135" y2="4348" stroke="#cccccc" stroke-width="1.5" />
+<line x1="135" y1="4348" x2="147.5" y2="4348" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="NO" data-source-index="1" data-op="AND">
+<title>M52: 灰色分拣动作</title>
+<line x1="147.5" y1="4348" x2="160.5" y2="4348" stroke="#cccccc" stroke-width="1.5" />
+<line x1="184.5" y1="4348" x2="197.5" y2="4348" stroke="#cccccc" stroke-width="1.5" />
+<line x1="160.5" y1="4333" x2="160.5" y2="4363" stroke="#cccccc" stroke-width="2.5" />
+<line x1="184.5" y1="4333" x2="184.5" y2="4363" stroke="#cccccc" stroke-width="2.5" />
+<text x="172.5" y="4328" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="27.17" lengthAdjust="spacingAndGlyphs">M52</text>
+<defs><clipPath id="annotation-60"><rect x="141.0" y="4362" width="63" height="34" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-60)">
+<text x="172.5" y="4373" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="55" lengthAdjust="spacingAndGlyphs">灰色分拣动</text>
+<text x="172.5" y="4388" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="11" lengthAdjust="spacingAndGlyphs">作</text>
+</g>
+</g>
+<line x1="197.5" y1="4348" x2="210" y2="4348" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-junction" data-anchor="0" data-x="210" data-y="4348">
+<circle cx="210" cy="4348" r="3" fill="#9cdcfe" />
+<text x="217" y="4363" font-family="Arial, sans-serif" font-weight="normal" font-size="9" fill="#9cdcfe" text-anchor="start" textLength="11.16" lengthAdjust="spacingAndGlyphs">A0</text>
+</g>
+<line x1="210" y1="4348" x2="210" y2="4348" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="2" data-op="MPS" data-anchor="0">
+<text x="218" y="4340" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPS</text>
+</g>
+<line x1="210" y1="4348" x2="210" y2="4348" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="4348" x2="895.36" y2="4348" stroke="#cccccc" stroke-width="1.5" />
+<line x1="895.36" y1="4348" x2="905.3599999999999" y2="4348" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="TIMER" data-source-index="3" data-op="OUT">
+<title>T12: 灰色动作1s</title>
+<path d="M 941.68 4333 Q 931.68 4348 941.68 4363" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 973.68 4333 Q 983.68 4348 973.68 4363" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="905.3599999999999" y1="4348" x2="936.68" y2="4348" stroke="#cccccc" stroke-width="1.5" />
+<line x1="978.68" y1="4348" x2="1010.0" y2="4348" stroke="#cccccc" stroke-width="1.5" />
+<text x="957.68" y="4352" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="24.18" lengthAdjust="spacingAndGlyphs">T12</text>
+<text x="979.68" y="4338" font-family="Arial, sans-serif" font-weight="bold" font-size="12" fill="#cccccc" text-anchor="start" textLength="22.32" lengthAdjust="spacingAndGlyphs">K10</text>
+<defs><clipPath id="annotation-61"><rect x="901.3599999999999" y="4362" width="112.64" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-61)">
+<text x="957.68" y="4373" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="57.64" lengthAdjust="spacingAndGlyphs">灰色动作1s</text>
+</g>
+</g>
+<line x1="1010.0" y1="4348" x2="1040" y2="4348" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="4348" x2="210" y2="4436" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="4" data-op="MRD" data-anchor="0">
+<text x="218" y="4428" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MRD</text>
+</g>
+<line x1="210" y1="4436" x2="210" y2="4436" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="4436" x2="930" y2="4436" stroke="#cccccc" stroke-width="1.5" />
+<line x1="930" y1="4436" x2="940.0" y2="4436" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="COIL" data-source-index="5" data-op="OUT">
+<title>Y7: 灰色转向机构</title>
+<path d="M 959.0 4421 Q 949.0 4436 959.0 4451" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 991.0 4421 Q 1001.0 4436 991.0 4451" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="940.0" y1="4436" x2="954.0" y2="4436" stroke="#cccccc" stroke-width="1.5" />
+<line x1="996.0" y1="4436" x2="1010.0" y2="4436" stroke="#cccccc" stroke-width="1.5" />
+<text x="975.0" y="4440" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="16.12" lengthAdjust="spacingAndGlyphs">Y7</text>
+<defs><clipPath id="annotation-62"><rect x="936.0" y="4450" width="78" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-62)">
+<text x="975.0" y="4461" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="66" lengthAdjust="spacingAndGlyphs">灰色转向机构</text>
+</g>
+</g>
+<line x1="1010.0" y1="4436" x2="1040" y2="4436" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="4436" x2="210" y2="4521" stroke="#cccccc" stroke-width="1.5" />
+<g class="source-stack" data-source-index="6" data-op="MPP" data-anchor="0">
+<text x="218" y="4513" font-family="Arial, sans-serif" font-weight="normal" font-size="10" fill="#9cdcfe" text-anchor="start" textLength="20.9" lengthAdjust="spacingAndGlyphs">MPP</text>
+</g>
+<line x1="210" y1="4521" x2="210" y2="4521" stroke="#cccccc" stroke-width="1.5" />
+<line x1="210" y1="4521" x2="930" y2="4521" stroke="#cccccc" stroke-width="1.5" />
+<line x1="930" y1="4521" x2="940.0" y2="4521" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="COIL" data-source-index="7" data-op="OUT">
+<title>Y10: 灰色分拣皮带</title>
+<path d="M 959.0 4506 Q 949.0 4521 959.0 4536" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M 991.0 4506 Q 1001.0 4521 991.0 4536" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<line x1="940.0" y1="4521" x2="954.0" y2="4521" stroke="#cccccc" stroke-width="1.5" />
+<line x1="996.0" y1="4521" x2="1010.0" y2="4521" stroke="#cccccc" stroke-width="1.5" />
+<text x="975.0" y="4525" font-family="Arial, sans-serif" font-weight="normal" font-size="13" fill="#cccccc" text-anchor="middle" textLength="24.18" lengthAdjust="spacingAndGlyphs">Y10</text>
+<defs><clipPath id="annotation-63"><rect x="936.0" y="4535" width="78" height="19" /></clipPath></defs>
+<g class="device-annotation" clip-path="url(#annotation-63)">
+<text x="975.0" y="4546" font-family="Arial, sans-serif" font-weight="normal" font-size="11" fill="#9cdcfe" text-anchor="middle" textLength="66" lengthAdjust="spacingAndGlyphs">灰色分拣皮带</text>
+</g>
+</g>
+<line x1="1010.0" y1="4521" x2="1040" y2="4521" stroke="#cccccc" stroke-width="1.5" />
+<line x1="60" y1="4606" x2="885" y2="4606" stroke="#cccccc" stroke-width="1.5" />
+<line x1="885" y1="4606" x2="895.0" y2="4606" stroke="#cccccc" stroke-width="1.5" />
+<g class="ladder-element" data-type="APP_INSTR" data-source-index="8" data-op="END">
+<title>END</title>
+<line x1="895.0" y1="4592" x2="895.0" y2="4620" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="4592" x2="901.0" y2="4592" stroke="#cccccc" stroke-width="2.5" />
+<line x1="895.0" y1="4620" x2="901.0" y2="4620" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="4592" x2="1010.0" y2="4620" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="4592" x2="1004.0" y2="4592" stroke="#cccccc" stroke-width="2.5" />
+<line x1="1010.0" y1="4620" x2="1004.0" y2="4620" stroke="#cccccc" stroke-width="2.5" />
+<text x="952.5" y="4610" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#cccccc" text-anchor="middle" textLength="20.46" lengthAdjust="spacingAndGlyphs">END</text>
+</g>
+<line x1="1010.0" y1="4606" x2="1040" y2="4606" stroke="#cccccc" stroke-width="1.5" />
+</g></svg>

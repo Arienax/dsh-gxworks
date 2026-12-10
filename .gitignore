@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0
 
 node_modules/
+.cache/
 npm-debug.log*
 *.tgz
 dist/
