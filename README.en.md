@@ -2,46 +2,134 @@
 
 # dsh-gxworks
 
-[![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/arienax/dsh-gxworks)
+A DeepSeek Harness plugin for Mitsubishi PLC project authoring, editing and automated verification, covering Ladder, Structured Text (ST), Function Block Diagram (FBD) and Sequential Function Chart (SFC).
 
-This plugin brings [GXWorks Agent](https://github.com/Arienax/gxworks-agent) into DeepSeek Harness for Ladder, ST, FBD and SFC tasks. Use chat to read GXW projects, generate program candidates and edit supported program objects offline.
+[![npm v0.5.2](https://img.shields.io/npm/v/dsh-gxworks?label=npm&color=blue)](https://www.npmjs.com/package/dsh-gxworks) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-green)](LICENSE) [![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/arienax/dsh-gxworks)
 
-The plugin registers the `gxworks-mcp-router` skill to select tools for each task. `dsh-gxworks@0.5.2` is a single self-contained npm package (about 43 MB) with `runtime/GXWorks-Agent-MCP-windows-x64.zip` bundled. No separate Python installation is required. Each version extracts locally on first launch and reuses that copy afterward. After extraction, the plugin automatically attempts to remove older local runtime directories. In-use directories can remain.
+**语言 / Language:** [简体中文](README.md) · **English**
 
-- **GX Works2** supports offline GXW authoring and editing in all four languages. Native compilation requires a local GX Works2 installation. Simulator2 provides read-only observation.
-- **GX Works3** supports LD/ST authoring, native compilation, static safety checks, and local Simulator3 on 21 programmable non-safety CPUs (4 iQ-F and 17 iQ-R). Simulator3 supports read-only power-on sampling and multi-step stimulus scenarios with I/O coverage. Native operations require local GX Works3. Protected safety CPU projects require the GUI for further work.
-- **Official manuals.** The built-in catalog contains metadata for 89 official Mitsubishi manuals with direct PDF links on `dl.mitsubishielectric.com`, sections, and page numbers. Vendor PDF originals and offline full-text indexes are excluded. `read_official_manual_pages` uses bundled `pypdfium2` to cache official PDFs locally on demand and extract text or render PNGs for selected pages.
+Links: [Releases](https://github.com/Arienax/gxworks-agent/releases) · [npm](https://www.npmjs.com/package/dsh-gxworks) · [Issues](https://github.com/Arienax/dsh-gxworks/issues) (bug reports and feature requests)
 
-## Licensing
+## 1. Overview
 
-**dsh-gxworks code and documentation are AGPL-3.0.** The bundled GXWorks Agent 0.5.2 backend and synchronized upstream skill are AGPL-3.0, with their notices preserved. [Corresponding source commit](runtime/backend.json) · [License](https://www.gnu.org/licenses/agpl-3.0.html).
+dsh-gxworks packages GXWorks Agent as a standard DeepSeek Harness (DSH) plugin for analysing `.gxw` / `.gx3` projects, generating program candidates and editing supported program objects offline inside a conversational engineering session, across Ladder, ST, FBD and SFC. The plugin registers the `gxworks-mcp-router` skill, which selects the underlying tools from the task intent.
 
-Distribution of covered software requires access to its complete Corresponding Source under the license; covered derivative works remain under AGPL-3.0. A modified version used interactively over a network must also offer its Corresponding Source to those remote users free of charge. Independent PLC programs generated with the tool do not automatically become AGPL-licensed merely through use of the tool.
+`dsh-gxworks@0.5.2` is a single self-contained npm package (about 43 MB) with `runtime/GXWorks-Agent-MCP-windows-x64.zip` bundled, so no separate Python setup is required. Each version extracts to a local directory on first launch and is reused afterwards; once extraction completes, the plugin tries to remove older runtime directories, and directories still in use may be kept.
 
-## Install
+## 2. Release information
 
-Requires Windows x64, Node.js ≥ 24.9 and DeepSeek Harness ≥ 0.2.2-rc.3, < 0.3.0. Use a Web or Desktop profile with the MCP manager service; replace `web` below with your profile name.
+The current version is **0.5.2**, published together with the upstream [`GXWorks Agent v0.5.2`](https://github.com/Arienax/gxworks-agent/releases/tag/v0.5.2) release.
 
-The host MCP manager registers GXWorks MCP and exposes its connection status. Disabling or uninstalling the plugin also stops its server. The first launch extracts the complete backend locally, with a startup allowance of 10 minutes.
+| Plugin version | Bundled backend | Source commit | Released |
+| --- | --- | --- | --- |
+| `dsh-gxworks@0.5.2` | GXWorks Agent `0.5.2` (MCP, Windows x64) | [`594dfb7`](https://github.com/Arienax/gxworks-agent/commit/594dfb7d60d6994c900a92ce02666b9e5b50085f) | 2026-12-08 |
+
+Highlights:
+
+- **Unified capability architecture and environment checks**: `NativeProvider` and `CapabilityRegistry` layer the provider surface, together with `PlcAi.NativeCompatibility.exe`, which inspects the host through standard Windows metadata and registry APIs. When prerequisites are unmet or a capability is not ready, calls return `CAPABILITY_UNSUPPORTED` with the available alternatives.
+- **Local UI diagnostics tools**: `inspect_gxworks2_ui` provides read-only diagnostics and `save_gxworks2_ui_profile` caches a fingerprint-keyed user profile, bringing the local MCP catalog to 70 tools.
+- **GX Works2 workflows**: offline `.gxw` authoring and editing in all four languages with blank template delivery, official CSV exchange, standard Win32/UIA visible compilation with per-phase timings, and MX Component / Simulator2 read-only state observation.
+- **GX Works3 workflows**: authoring for 21 programmable non-safety CPUs (iQ-F / iQ-R), PLCopen XML exchange, compilation with save and cold reopen (including FB / FUN projects), and Simulator3 scenarios, with an optional Authenticode verification policy.
+- **Live validation scope**: visible warm-window compilation on GX Works2 was exercised on English GX Works2 `1.635.0.1` with a CP936 FX3U FBD project; close-save prompts in Simplified Chinese and Japanese UI locales currently need operator confirmation.
+- **Release artifact verification**: the bundled artifact is `GXWorks-Agent-MCP-windows-x64.zip` (43,047,357 bytes, SHA-256 `9488c816f591993410be4ac8c1a06aa26b6437272c3ef50a449662219d34320c`); this release does not include the Full (Web + MCP) desktop bundle.
+
+See the [upstream release page](https://github.com/Arienax/gxworks-agent/releases/tag/v0.5.2) for the complete changelog.
+
+## 3. Core capabilities
+
+- **GX Works2 projects**: offline authoring and editing of `.gxw` files in all four languages with no Mitsubishi software installed. On a machine with GX Works2, the plugin compiles through the native compiler and observes run state through Simulator2.
+- **GX Works3 projects**: LD / ST authoring, native compilation, static safety checks, and Simulator3 power-on sampling with multi-step stimulus scenarios (with I/O coverage) on 21 programmable non-safety CPUs (4 iQ-F and 17 iQ-R). With GX Works3 installed it compiles natively, and the backend launches an isolated Simulator3 instance itself; protected safety CPU projects must continue in the vendor GUI.
+- **Official manual lookup**: metadata for 89 official Mitsubishi manuals, with direct `dl.mitsubishielectric.com` PDF links, sections and page numbers (vendor PDF originals and offline full-text indexes are excluded). `read_official_manual_pages` uses bundled `pypdfium2` to cache official PDFs locally on demand and extract text or render PNG images for selected pages.
+
+## 4. License and compliance
+
+dsh-gxworks code and documentation are released under AGPL-3.0; the bundled GXWorks Agent 0.5.2 backend and the synchronized upstream skill are also AGPL-3.0, with their notices preserved (see the [corresponding source commit](runtime/backend.json) and the [AGPL-3.0 text](https://www.gnu.org/licenses/agpl-3.0.html)).
+
+**Open-source obligations**: AGPL-3.0 is a strong copyleft license. Distributing covered programs or modified versions requires providing the complete Corresponding Source, and covered derivative works must remain under AGPL-3.0. A modified version offered to users as an interactive network service must also offer those users the Corresponding Source free of charge. Shipping covered modifications or derivatives as closed source, or using a network service to avoid these obligations, is not permitted. Independent PLC programs produced with this tool do not automatically become AGPL-3.0. The license text governs the exact rights and obligations.
+
+## 5. Installation and deployment
+
+### 5.1 Requirements
+
+- Operating system: Windows x64
+- Runtime: Node.js ≥ 24.9
+- Host: DeepSeek Harness ≥ 0.2.2-rc.3 and < 0.3.0 (a Web or Desktop profile with the MCP manager service)
+
+### 5.2 Deployment notes
+
+The host's MCP manager registers and hosts the GXWorks MCP service, and its connection status is visible in the host. Disabling or uninstalling the plugin stops that service as well. The first launch extracts the complete backend runtime locally, with a 10-minute startup allowance.
+
+### 5.3 Install commands
+
+Replace `web` below with the profile you actually use:
 
 ```powershell
+# Install from npm
 dsh plugin --profile web add dsh-gxworks
+
+# Or install from the GitHub repository
+dsh plugin --profile web add github:Arienax/dsh-gxworks
 ```
 
-To install from GitHub, use `dsh plugin --profile web add github:Arienax/dsh-gxworks`. To find the plugin in the marketplace, add the [market index](https://arienax.github.io/dsh-gxworks/index.json).
+To install from the marketplace, add the [market index](https://arienax.github.io/dsh-gxworks/index.json) first.
 
-## Use
+## 6. Usage
 
-Open a chat in the same profile and try one of these requests.
+Once installed, give engineering instructions in natural language in the chat of the same profile; there is no need to name the underlying tools.
 
-The DSH session model calls upstream MCP tools directly. The backend selects Direct or Design; Design proposals are confirmed through the host's question window. The plugin configures whole-document delivery in the upstream MCP server. Referenced facts use the upstream restore tool; the plugin does not assemble pages or rewrite results. DSH may retain a preview of long output with a full-file link; follow the host's instructions to read the complete result.
+### 6.1 Typical scenarios
 
-The plugin no longer provides `gxworks_generate_ladder` or its own generation schema, instruction-selection policy, structural repair loop or mandatory review. Upstream owns Ladder/ST/FBD/SFC contracts, condition expansion, named operand binding, timer conversion and candidate saving. Report compilation and behavior checks from the backend's actual results. [Independent case format](runtime/README.md#independent-io-cases)
+| Scenario | Example instruction | What the backend does |
+| --- | --- | --- |
+| Environment and session check | “Where is GX Works2 installed, and which project is open?” | Calls `list_gxworks2_sessions`, returning the executable path and listing windows and project state separately. |
+| Existing project analysis | “Read `D:\plc\line1.gxw` and explain the start conditions and interlocks in MAIN.” | Calls `inspect_gxw_project` for the external project, then `read_network` network by network. |
+| Device investigation | “What does M20 do in MAIN, and which rungs drive it?” | Searches the current program and locates the network, rungs and every write site for the device. |
+| Local parameter change | “Change `MOV K100 D200` to K200 and leave the rest alone.” | Locates the network → `patch_program` produces a diff candidate → the new version is saved after operator confirmation. |
+| Incremental logic insertion | “Add an interlock before the Y0 rung: block Y0 while X12 is not made.” | Reads the related networks → submits a partial candidate → reports the change diff for review. |
+| Live editing in the open editor | “Replace the MAIN rung block currently open in GX Works2 with the interlocked version and let me save it.” | Active-window editing: `read_live_ladder` / `apply_live_ladder_diff` for ladder, or `read_gxworks2_active_st` / `edit_st_selection` for ST (requires an interactive desktop and a bound project). |
+| New program (GX Works2) | “FX3U: X0 start, X1 stop, X2 emergency stop (NC). After start Y0 runs the conveyor, 3 s later Y1 extends the cylinder, Y1 retracts when X3 is made, and the emergency stop drops every output immediately. Give me the ladder with Chinese device comments.” | Creates the project → generates a Ladder candidate → static checks → native compilation with GX Works2 → cold reopen and readback. |
+| Open-ended process design | “Three-colour sorting: give me 2–3 sorting and counting approaches, then generate code after I choose.” | Routes to Design, presents candidate approaches and open parameters, and generates after the user confirms. |
+| Cross-vendor migration | “Rewrite this Siemens ST for FX5U and export the file once it compiles.” | Static pre-check against the source model, then a rewrite following the target CPU instruction set and device rules. |
+| New program (GX Works3) | “New FX5U project, ST with a 10 s timer alternating output, and output the `.gx3` once it compiles.” | `validate_gx3_st` pre-check → `create_gx3_project` → `lint_gx3_project` → `compile_gx3_project` → cold reopen. |
+| Simulation verification | “Run it in Simulator3: set X2 to 1 and read Y0 and D20 to confirm the expected result.” | `run_gx3_simulator_scenario` writes stimulus inputs, waits for scan cycles, reads outputs and asserts each step. |
+| Run state and waveform monitoring | “Connect Simulator2, read the current X0 and Y0 values and record 10 seconds.” | `connect_simulator` plus `read_simulator_devices` / `start_simulator_trace`. |
+| Manual and fault-code lookup | “How does SPD work on FX3U? Give me the page.” “What does error 0x1903 mean?” | Locates the manual and pages in the built-in catalog → `read_official_manual_pages` extracts the text or renders the page image. |
+| Static safety audit | “List the missing interlocks, double coils, scan-order problems and duplicate writes in this program.” | `lint_gx3_project` for GX Works3 and `get_diagnostics` for GXW, each with location and repair advice. |
+| CSV cross-check | “Cross-check the action sequence in MAIN against these program and comment CSVs exported from GX Works2.” | `inspect_gxworks2_csv_files` parses network by network and compares against the device comments. |
 
-- “List my PLC projects.” This calls `mcp__gxworks__list_projects` and lets you check that the plugin is connected.
-- “Where is GX Works2 installed, and is a project open?” The `mcp__gxworks__list_gxworks2_sessions` tool reports the executable path detected by the backend and lists open windows and their project state separately.
-- “Read this GXW file and explain the start conditions in MAIN.” Include the path to the project file.
+### 6.2 Worked example
 
-To update, run `dsh plugin --profile web update dsh-gxworks`. To uninstall, run `dsh plugin --profile web remove dsh-gxworks`.
+**Request**: “An FX3U runs a conveyor: X0 starts, X1 stops, X2 is the NC emergency stop, X3 confirms the cylinder is extended. After start, Y0 runs the conveyor; 3 seconds later Y1 extends the cylinder, and Y1 retracts when X3 is made. Stop waits for the current cycle to finish; the emergency stop drops Y0 and Y1 immediately. Generate the ladder and add Chinese device comments.”
 
-[中文](README.md)
+**Execution flow**:
+
+1. **Mode selection and project creation**: the backend recognises a complete sequence and timing specification, routes to Direct, creates the project and generates the ladder candidate.
+2. **Candidate review and iteration**: it reports the conditions, output logic, device list and comments of every network; a follow-up such as “change the second delay to 5 seconds” becomes an incremental revision of the current candidate.
+3. **Native compilation and readback**: with GX Works2 installed, the backend starts a GX Works2 instance in a temporary directory for native compilation and cold-reopens the result, reporting compile status and a spot check of the comments.
+4. **Simulation verification**: given assertion conditions such as “three seconds after X0, Y1 should be 1; after the emergency stop both Y0 and Y1 should be 0”, the simulator runs the stimulus sequence and returns a verification report.
+
+## 7. Requirements and compatibility
+
+### 7.1 Offline and native capability boundary
+
+- **Offline (no Mitsubishi software required)**: reading and writing `.gxw` / `.gx3` projects, generating and editing programs in all four languages, static safety checks and file export all run locally.
+- **Native (requires the vendor software installed locally)**:
+  - GX Works2 CPUs (FX, Q, L): with GX Works2 installed, native compilation and cold-reopen readback; together with Simulator2, run-state observation.
+  - GX Works3 CPUs (iQ-F and iQ-R, 21 in total): with GX Works3 installed, native compilation, save and cold reopen, plus Simulator3 multi-step scenarios (launched by the backend, returning I/O coverage).
+  - Real PLC read-only sampling: install MX Component and configure the logical station.
+
+### 7.2 Runtime behaviour
+
+- **Environment self-check**: `inspect_native_environment` reports the installed vendor software and registry state; when a required component is missing, related calls return `CAPABILITY_UNSUPPORTED` together with alternatives.
+- **Generation-mode routing**: for new programs the backend decides automatically — a complete sequence, timing, algorithm or an explicit request to generate directly uses Direct; open-ended process trade-offs use Design (with the [independent case format](runtime/README.md#independent-io-cases)).
+- **Long output handling**: for large responses, DSH may first show a summary with a link to the complete file; follow that link to read the full result.
+
+## 8. Maintenance: update and uninstall
+
+```powershell
+# Update the plugin
+dsh plugin --profile web update dsh-gxworks
+
+# Uninstall the plugin
+dsh plugin --profile web remove dsh-gxworks
+```
