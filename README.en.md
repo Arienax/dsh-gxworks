@@ -135,3 +135,11 @@ dsh plugin --profile web update dsh-gxworks
 # Uninstall the plugin
 dsh plugin --profile web remove dsh-gxworks
 ```
+
+---
+
+## ☕ Buy me a coffee
+
+If GXWorks Agent has saved you time, you can buy me a coffee on [Afdian](https://ifdian.net/a/arienax) or scan the code below with WeChat. Thanks for your support!
+
+<img src="assets/wechat-reward.jpg" width="320" alt="WeChat tip code">
