@@ -1,7 +1,7 @@
 {
   "name": "dsh-gxworks",
-  "version": "0.5.2",
-  "description": "Read, generate and edit Mitsubishi PLC projects in DeepSeek Harness. Includes the GXWorks Agent MCP backend for Windows x64. GitHub project at https://github.com/Arienax/dsh-gxworks Bundled GXWorks Agent 0.5.2 is licensed under AGPL-3.0.",
+  "version": "0.6.0",
+  "description": "Use natural language to analyze, generate and edit Mitsubishi PLC programs for GX Works2 and GX Works3. Compile projects, run simulations and search official manuals.",
   "license": "AGPL-3.0",
   "author": "Arienax",
   "homepage": "https://github.com/Arienax/dsh-gxworks#readme",
@@ -11,19 +11,22 @@
   },
   "icon": "icon.svg",
   "type": "module",
-  "main": "./index.mjs",
+  "main": "./host.mjs",
   "engines": {
     "node": ">=24.9.0",
-    "dsh": ">=0.2.2-rc.3 <0.3.0"
+    "dsh": ">=0.2.2-rc.3 <0.4.0"
   },
   "exports": {
-    ".": "./index.mjs",
+    ".": "./host.mjs",
     "./package.json": "./package.json",
     "./locale/*.json": "./locale/*.json",
-    "./icon": "./icon.svg"
+    "./icon": "./icon.svg",
+    "./client": "./client.js"
   },
   "files": [
     "index.mjs",
+    "host.mjs",
+    "client.js",
     "launch/design-review.mjs",
     "cordis.patch.yml",
     "launch/mcp-launch.mjs",
@@ -32,10 +35,13 @@
     "runtime/GXWorks-Agent-MCP-windows-x64.zip",
     "runtime/README.md",
     "scripts/check-package.mjs",
+    "scripts/benchmark_desktop.py",
+    "docs/desktop-tool-modes.md",
     "skills/**/*.md",
     "skills/**/*.txt",
     "locale/*.json",
     "icon.svg",
+    "assets/wechat-reward.jpg",
     "README.md",
     "README.en.md",
     "LICENSE"
@@ -61,6 +67,31 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-api-remotes"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": ">=3.18.4 <4",
+    "@deepseek-ai/dsh-mcp-manager": ">=0.2.2-rc.3 <0.4.0",
+    "react": ">=18 <20"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-mcp-manager": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
     }
   }
 }

@@ -25,12 +25,6 @@ function syncRelease(pluginVersion) {
   for (const name of ['README.md', 'README.en.md']) {
     const path = join(packageRoot, name)
     const original = readFileSync(path, 'utf8')
-    const documented = original.match(/`dsh-gxworks@([^`]+)`/)?.[1]
-    // A checkout can still bundle an older runtime than the published npm release.
-    if (documented && documented.localeCompare(pluginVersion, 'en', { numeric: true }) > 0) {
-      process.stderr.write(`[dsh-gxworks] 保留 ${name} 中较新的发行信息 ${documented}（本地包 ${pluginVersion}）\n`)
-      continue
-    }
     let updated = original
     function replace(pattern, replacement) {
       if (!pattern.test(updated)) throw new Error(`${name} 无法定位发行信息 ${pattern}`)
@@ -46,6 +40,10 @@ function syncRelease(pluginVersion) {
     replace(/\[(对应源码提交|corresponding source commit)\]\([^)]+\)/, `[$1](${url})`)
     if (updated !== original) changes.set(path, updated)
   }
+  const runtimeDoc = join(packageRoot, 'runtime', 'README.md')
+  const original = readFileSync(runtimeDoc, 'utf8')
+  const updated = original.replace(/for release `[^`]+`/, `for release \`${version}\``)
+  if (updated !== original) changes.set(runtimeDoc, updated)
   const release = `${version}-${short}`
   if (backend.version !== version || backend.sourceCommit !== commit || backend.release !== release) {
     const metadata = { ...backend, version, release, sourceCommit: commit }

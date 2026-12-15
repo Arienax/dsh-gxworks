@@ -188,7 +188,7 @@ function droppedClaimLine(row, locale) {
  * @returns undefined when the draft is not for the human yet, `{block}` when the
  * host cannot ask, otherwise `{data}` — the response returned to the session model.
  */
-export async function reviewDesign(ctx, exec, body) {
+export async function reviewDesign(ctx, exec, body, approvals = designApprovals) {
   const draft = body?.data
   const choices = draft?.review?.approaches
   if (!body?.ok || !choices?.length) return
@@ -201,7 +201,7 @@ export async function reviewDesign(ctx, exec, body) {
   const askUser = ctx.get?.('userQuestions')
   if (!askUser) return { block: '当前宿主没有用户确认入口。可在 Desktop 打开此草稿继续确认。' }
   const session = exec.agent?.session
-  designApprovals.delete(session)
+  approvals.delete(session)
   const locale = localeOf(draft.user_requirement)
   const words = wordsOf(locale)
   const numbered = choice => `${choice.name}`
@@ -282,12 +282,12 @@ export async function reviewDesign(ctx, exec, body) {
   if (index >= 0 && !unanswered.length) {
     const selection = { draft_id: draft.draft_id, approach_id: choices[index].approach_id,
       ...(answered ? { parameter_answers: parameterAnswers } : {}) }
-    designApprovals.set(session, selection)
+    approvals.set(session, structuredClone(selection))
     return { data: { approved: true, next_actions: [{ tool: 'confirm_design_plan', arguments: selection }] } }
   }
   if (index >= 0) {
     // Keep the same draft; only the answers are missing.
-    designApprovals.delete(session)
+    approvals.delete(session)
     return { data: { approved: false,
       feedback: `用户选择了${labels[index]}，但必填参数尚未回答：${unanswered.join('、')}。`
         + '请用 propose_design_plan({}) 重新展示这份草稿并再次向用户提问；答案只随参数提交，不要并入 user_requirement，也不要重新设计。',

@@ -118,6 +118,8 @@ export function splitArgs(argv) {
     const value = argv[index]
     if (value === '--print-plan') {
       ours.printPlan = true
+    } else if (value === '--bundled') {
+      ours.bundled = true
     } else if (value === '--agent-root' || value === '--set-root') {
       const next = argv[index + 1]
       if (next === undefined || next.startsWith('--')) {
@@ -195,9 +197,9 @@ export function planLaunch(options = {}) {
     settingsPath: settingsPath(env),
   })
 
-  const resolveCommand = ({ root, source }) => {
+  const resolveCommand = ({ root, source }, sourceOnly = false) => {
     const frozen = join(root, FROZEN_LAUNCHER)
-    if (isFile(frozen)) {
+    if (!sourceOnly && isFile(frozen)) {
       return { command: frozen, args: [], flavor: 'frozen', agentRoot: root, agentRootSource: source }
     }
 
@@ -275,6 +277,16 @@ export function planLaunch(options = {}) {
     return { ...finish(plan), remembered: written, plannedAt: now() }
   }
 
+  if (options.sourceRoot) {
+    return finish(resolveCommand({ root: resolve(options.sourceRoot), source: 'flag' }, true))
+  }
+
+  const bundledPlan = () => finish({ command: join(bundledRoot, backend.executable), args: [], flavor: 'frozen',
+    agentRoot: bundledRoot, agentRootSource: 'bundled', prepareRequired: !runtimeReady(bundledRoot) })
+  if (ours.bundled) {
+    if (!isFile(archive)) throw new LaunchPlanError('安装包缺少内置 Runtime ZIP。')
+    return bundledPlan()
+  }
   if (explicitExe) {
     const exe = resolve(explicitExe)
     if (!isFile(exe)) {
@@ -304,8 +316,7 @@ export function planLaunch(options = {}) {
   }
 
   if (isFile(archive)) {
-    return finish({ command: join(bundledRoot, backend.executable), args: [], flavor: 'frozen',
-      agentRoot: bundledRoot, agentRootSource: 'bundled', prepareRequired: !runtimeReady(bundledRoot) })
+    return bundledPlan()
   }
 
   const discovered = discoverAgentRoot({ cwd, isFile })

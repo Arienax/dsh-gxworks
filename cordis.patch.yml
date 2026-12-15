@@ -3,8 +3,9 @@
 # ============================================================================
 # dsh-gxworks —— 把 GXWorks Agent 的 MCP 服务与路由 Skill 挂进 DeepSeek Harness
 # ----------------------------------------------------------------------------
-# 这一层 patch 装载 Host 模块和技能。Host 通过 DSH rc.3 的 mcpManager
-# 注册 GXWorks Agent MCP，工具名称仍为 mcp__gxworks__<原始工具名>；
+# 这一层 patch 装载 Host 模块和技能。Host 通过 DSH 的 mcpManager
+# 注册 GXWorks Agent MCP。默认使用 mcp__gxworks__<原始工具名>。
+# 可在插件详情的“工具设置”切换直连、DSH 按需加载或后端精简模式。
 # 禁用或卸载本插件时，由宿主收回服务和工具，不另留静态 MCP 配置。
 #   用 @deepseek-ai/dsh-skill-filesystem 注册一个只扫描本包 skills/ 的
 #      独立技能源（providerName: gxworks），把 gxworks-mcp-router 技能带进目录。

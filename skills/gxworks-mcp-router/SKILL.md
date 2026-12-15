@@ -3,19 +3,23 @@ name: gxworks-mcp-router
 description: >-
   为 GXWorks Agent 的 GX Works2 / GX Works3 工程任务选择 MCP 工具与工作流，
   覆盖 FX / FX3U / iQ-F FX5U / iQ-R / Q / L 和 Simulator2 / Simulator3。
-  用于 Ladder/ST/FBD/SFC 生成与修改、工程读取与原生编译、模拟器观察，
+  用于 Ladder/ST/FBD/SFC 生成与修改、活动编辑器读写、工程读取与原生编译、模拟器观察、离线通信与电子凸轮，
   以及三菱官方 PDF 手册定位与原文逐页读取。
 metadata:
   compatibility: >-
     需要已连接 GXWorks Agent MCP；原生工程能力依赖服务端 Windows 与 Mitsubishi 安装。
     以实际连接服务的工具 schema、instructions 和 output_contract 为准。
   source-repository: Arienax/gxworks-agent
-  version: '2.2.1'
+  version: '2.2.5'
 ---
 
 # GXWorks MCP 任务路由
 
-先确定输入是新需求、Agent 保存版本、外部 GXW/CSV，还是已打开的 GX Works2 工程，再选择对应入口。用户指定的工作目录、CPU、语言、程序名和版本直接沿用。当前连接的 MCP 可能来自另一份安装；更新本技能不会重启或切换服务，不能把某份源码的能力当成当前连接已支持的能力。
+先确定输入是新需求、Agent 保存版本、外部 GXW/CSV，还是已打开的 GX Works2 / GX Works3 工程，再选择对应入口。用户指定的工作目录、CPU、语言、程序名和版本直接沿用。当前连接的 MCP 可能来自另一份安装；更新本技能不会重启或切换服务，不能把某份源码的能力当成当前连接已支持的能力。
+
+若当前连接列出 `gxworks_discover`、`gxworks_read`、`gxworks_apply`，下文工具名均为操作名。用 `query` 搭配工程格式或 CPU 搜索。连续读取可一次说明顺序，例如“先盘点 .gx3，再追踪 Y3”。复用各项的 `inputSchema`，按 `via` 逐项传 `name` 和 `arguments`，后一步使用上一步实际返回的引用。缺少参数定义时用 `gxworks_discover(name=操作名)` 单独查询。返回的 `next_actions` 也按同一方式调用。
+
+源码版以 `scripts/mcp_entry.py --local --dev` 启动时，热重载会保留所选工程和固定版本。重载后刷新工具列表，精简模式重新查询操作参数。临时文件引用、窗口或仿真会话失效时，按原目标重新检查或列举。写入结果不明确时先查回执。修改网关或初始化说明后需重连，修改本技能后通过宿主重新加载技能。
 
 ## 入口选择
 
@@ -27,9 +31,16 @@ metadata:
 | 修改或确认需求规格 | `get_project_spec` → `update_project_spec`；用户明确确认展示的草稿后才用 `confirm_project_spec`。普通 Direct 生成不额外插入规格确认流程。 |
 | 只读分析外部文件/已打开工程 | `.gxw` 用 `inspect_gxw_project`；CSV 用 `inspect_gxworks2_csv_files`；窗口用 `list_gxworks2_sessions` → `read_gxworks2_snapshot`。不为只读分析创建无关工程。 |
 | 只读分析外部 GX Works3 工程 | `.gx3` 用 `inspect_gx3_project`，再用 `gx3_ref` 调用 `read_gx3_source`、`trace_gx3_device` 或 `lint_gx3_project`。用返回的 `source_id` 和 `next_offset` 续读；受保护时报告证据边界。 |
+| 审计或改写通信参数 | 本地保存的 GXW/GX3 用 `audit_plc_communication`；用户授权写副本时用 `rewrite_plc_ethernet`，提供全新输出路径。适用型号及物理总线参数见[工具目录](references/tool-catalog.md#离线通信与电子凸轮)。 |
+| 新建或追加坐标凸轮并配置轴参数 | RD77GF4 GX3 用本地 `create_gx3_cam_project`，QD77MS2/4/16 PCW 用 `create_pcw_project`。选择模板和多模块时见[工作流](references/workflows.md#创建-gx3-或-pcw-坐标凸轮)。 |
+| 编辑系统、标记检测、特殊定位、多轴插补、块启动、同步编码器、指令生成轴和同步控制 | `inspect_motion_project` 读现状，`configure_motion_project` 预览或另存。新建时共用 [`motion` 参数](references/workflows.md#配置-simple-motion-工程)。 |
+| 诊断或调整电子凸轮 | `diagnose_cam_curve` 读取坐标 CSV、QD77MS PCW 和 RD77GF4 GX3。`adjust_cam_curve` 可预览或输出同格式新文件，精确点数传 `point_count`，约束采样传 `sampling.strategy="constrained"`。按[工具目录](references/tool-catalog.md#离线通信与电子凸轮)核对 `motion_check` 和 `published`。 |
+| 调整轴参数 | QD77MS PCW 用 `rewrite_pcw_axis_parameters`，RD77GF4 GX3 用 `rewrite_gx3_axis_parameters`。核对单位和倍率后再写 Pr.2、Pr.3 或 Pr.8。 |
+| 读取或编辑活动窗口中的程序 | 仅在用户明确要求在线或前台操作时使用，且要求 `--mode local`。GX Works2 ST 用 `read_gxworks2_active_st` → `edit_st_selection`，简单 LD 用 `read_live_ladder` → `apply_live_ladder_diff`；GX Works3 ST 用 `read_active_st` → `replace_active_st`。先绑定实际窗口与活动程序，按[活编辑工作流](references/workflows.md#活动窗口读写)核对结果。默认使用离线源码编辑。 |
 | 在 Simulator3 读取 GX3 上电快照 | 支持采样的 CPU 先编译，再调用 `read_gx3_simulator_devices`。D 返回无符号 16 位字，M/Y/SM 返回 0 或 1。检查 `simulation.stopped`。 |
 | 在 Simulator3 验证顺控和联锁 | 仅 local 模式对已编译的可编程非安全 iQ-F/iQ-R 工程调用 `run_gx3_simulator_scenario`。先验证正常流程，再根据 `coverage` 检查联锁和故障响应。逐步采样并断言，核对 `steps`、`failed_step` 和 `simulation.stopped`。写入只发生于本次启动的隔离 Simulator3。 |
 | 编写与交付 GX Works3 工程 | 用 `validate_gx3_ladder` 按 iQ-F/iQ-R 型号预检梯形图 JSON，ST 则用 `validate_gx3_st`。在 local 模式新建或编辑。回执为 `stale` 时调用 `compile_gx3_project`，原生 `bodyMLD` 写入成功会直接返回 `compiled`。用新的 `gx3_ref` 检查源码。输出传尚不存在的 `.gx3` 绝对路径。 |
+| GX Works3 自由画布 FBD/LD | 先用 `get_gx3_fbd_context` 提交原需求和精确 CPU，按 `next_block_offset` 续读目录。宿主生成具名节点及引脚连接，再用 local 模式 `author_gx3_fbd` 提交候选和新输出路径。修复回执指出缺少的引脚、块或复用条件。成功后按 `next_actions` 回读工程。 |
 | 导入外部 GXW 后编辑 | `import_gxw_project` 创建源码版本；多程序文件明确选择 `program`，按文件实际 CPU/语言处理。 |
 | 查询指令、软元件或诊断码 | `search_plc_manual` 带实际 CPU、目标 `language` 和所需 `aspects` → `read_official_manual_pages` 读取定位到的原文。 |
 | GX Works2 编译 | 在已绑定的可见 GX Works2 工程中使用 CompileInspector。 |
