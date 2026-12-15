@@ -4,7 +4,7 @@
 
 A DeepSeek Harness plugin for Mitsubishi PLC project authoring, editing and automated verification, covering Ladder, Structured Text (ST), Function Block Diagram (FBD) and Sequential Function Chart (SFC).
 
-[![npm v0.5.2](https://img.shields.io/npm/v/dsh-gxworks?label=npm&color=blue)](https://www.npmjs.com/package/dsh-gxworks) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-green)](LICENSE) [![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/arienax/dsh-gxworks)
+[![npm v0.6.0](https://img.shields.io/npm/v/dsh-gxworks?label=npm&color=blue)](https://www.npmjs.com/package/dsh-gxworks) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-green)](LICENSE) [![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/arienax/dsh-gxworks)
 
 [Sponsor me](https://ifdian.net/a/arienax)
 
@@ -16,26 +16,17 @@ Links: [Releases](https://github.com/Arienax/gxworks-agent/releases) · [npm](ht
 
 dsh-gxworks packages GXWorks Agent as a standard DeepSeek Harness (DSH) plugin for analysing `.gxw` / `.gx3` projects, generating program candidates and editing supported program objects offline inside a conversational engineering session, across Ladder, ST, FBD and SFC. The plugin registers the `gxworks-mcp-router` skill, which selects the underlying tools from the task intent.
 
-`dsh-gxworks@0.5.2` is a single self-contained npm package (about 43 MB) with `runtime/GXWorks-Agent-MCP-windows-x64.zip` bundled, so no separate Python setup is required. Each version extracts to a local directory on first launch and is reused afterwards; once extraction completes, the plugin tries to remove older runtime directories, and directories still in use may be kept.
+`dsh-gxworks@0.6.0` is a single self-contained npm package with `runtime/GXWorks-Agent-MCP-windows-x64.zip` bundled, so no separate Python setup is required. Each version extracts to a local directory on first launch and is reused afterwards; once extraction completes, the plugin tries to remove older runtime directories, and directories still in use may be kept.
 
 ## 2. Release information
 
-The current version is **0.5.2**, published together with the upstream [`GXWorks Agent v0.5.2`](https://github.com/Arienax/gxworks-agent/releases/tag/v0.5.2) release.
+Version **0.6.0** bundles [GXWorks Agent 0.6.0](https://github.com/Arienax/gxworks-agent/releases/tag/v0.6.0). Choose On-demand, Direct or Compact in the plugin settings.
 
 | Plugin version | Bundled backend | Source commit | Released |
 | --- | --- | --- | --- |
-| `dsh-gxworks@0.5.2` | GXWorks Agent `0.5.2` (MCP, Windows x64) | [`594dfb7`](https://github.com/Arienax/gxworks-agent/commit/594dfb7d60d6994c900a92ce02666b9e5b50085f) | 2026-12-08 |
+| `dsh-gxworks@0.6.0` | GXWorks Agent `0.6.0` (MCP, Windows x64) | [`6613976`](https://github.com/Arienax/gxworks-agent/commit/661397652b8e5982d18e4b47835945cd92bfd45c) | 2026-12-14 |
 
-Highlights:
-
-- **Unified capability architecture and environment checks**: `NativeProvider` and `CapabilityRegistry` layer the provider surface, together with `PlcAi.NativeCompatibility.exe`, which inspects the host through standard Windows metadata and registry APIs. When prerequisites are unmet or a capability is not ready, calls return `CAPABILITY_UNSUPPORTED` with the available alternatives.
-- **Local UI diagnostics tools**: `inspect_gxworks2_ui` provides read-only diagnostics and `save_gxworks2_ui_profile` caches a fingerprint-keyed user profile, bringing the local MCP catalog to 70 tools.
-- **GX Works2 workflows**: offline `.gxw` authoring and editing in all four languages with blank template delivery, official CSV exchange, standard Win32/UIA visible compilation with per-phase timings, and MX Component / Simulator2 read-only state observation.
-- **GX Works3 workflows**: authoring for 21 programmable non-safety CPUs (iQ-F / iQ-R), PLCopen XML exchange, compilation with save and cold reopen (including FB / FUN projects), and Simulator3 scenarios, with an optional Authenticode verification policy.
-- **Live validation scope**: visible warm-window compilation on GX Works2 was exercised on English GX Works2 `1.635.0.1` with a CP936 FX3U FBD project; close-save prompts in Simplified Chinese and Japanese UI locales currently need operator confirmation.
-- **Release artifact verification**: the bundled artifact is `GXWorks-Agent-MCP-windows-x64.zip` (43,047,357 bytes, SHA-256 `9488c816f591993410be4ac8c1a06aa26b6437272c3ef50a449662219d34320c`); this release does not include the Full (Web + MCP) desktop bundle.
-
-See the [upstream release page](https://github.com/Arienax/gxworks-agent/releases/tag/v0.5.2) for the complete changelog.
+Choose a mode for your task under **Plugins → GXWorks Agent → Tool settings**.
 
 ## 3. Core capabilities
 
@@ -45,7 +36,7 @@ See the [upstream release page](https://github.com/Arienax/gxworks-agent/release
 
 ## 4. License and compliance
 
-dsh-gxworks code and documentation are released under AGPL-3.0; the bundled GXWorks Agent 0.5.2 backend and the synchronized upstream skill are also AGPL-3.0, with their notices preserved (see the [corresponding source commit](runtime/backend.json) and the [AGPL-3.0 text](https://www.gnu.org/licenses/agpl-3.0.html)).
+dsh-gxworks code and documentation are released under AGPL-3.0; the bundled GXWorks Agent 0.6.0 backend and the synchronized upstream skill are also AGPL-3.0, with their notices preserved (see the [corresponding source commit](https://github.com/Arienax/gxworks-agent/commit/661397652b8e5982d18e4b47835945cd92bfd45c) and the [AGPL-3.0 text](https://www.gnu.org/licenses/agpl-3.0.html)).
 
 **Open-source obligations**: AGPL-3.0 is a strong copyleft license. Distributing covered programs or modified versions requires providing the complete Corresponding Source, and covered derivative works must remain under AGPL-3.0. A modified version offered to users as an interactive network service must also offer those users the Corresponding Source free of charge. Shipping covered modifications or derivatives as closed source, or using a network service to avoid these obligations, is not permitted. Independent PLC programs produced with this tool do not automatically become AGPL-3.0. The license text governs the exact rights and obligations.
 
@@ -55,7 +46,7 @@ dsh-gxworks code and documentation are released under AGPL-3.0; the bundled GXWo
 
 - Operating system: Windows x64
 - Runtime: Node.js ≥ 24.9
-- Host: DeepSeek Harness ≥ 0.2.2-rc.3 and < 0.3.0 (a Web or Desktop profile with the MCP manager service)
+- Host: DeepSeek Harness ≥ 0.2.2-rc.3 and < 0.4.0 (a Web or Desktop profile with the MCP manager service)
 
 ### 5.2 Deployment notes
 
@@ -122,6 +113,24 @@ Once installed, give engineering instructions in natural language in the chat of
 
 ### 7.2 Runtime behaviour
 
+Open **Plugins → GXWorks Agent → Tool settings** and choose a mode for your task.
+
+| Mode | Recommended uses |
+|---|---|
+| **On-demand (recommended)** | Everyday programming, project review and small edits |
+| Direct | Intensive debugging, module integration and repeated checks |
+| Compact | Large project analysis, cross-program reviews and extended troubleshooting |
+
+Wait for active calls to finish, then select **Save and reconnect**. Review pending design drafts again after reconnecting. **Restore defaults** previews inherited settings until saved.
+
+Advanced settings include the local read budget (`readBudgetTokens`, 1,000–128,000), tool timeout (`toolTimeoutSeconds`, default 600) and `autoReconnect`. Choose a trusted source folder because its Python entry point will run. External HTTP servers supply their own tools. Leave `httpEndpoint` blank to use the profile’s `url` and `headers`. A new address gets no inherited headers.
+
+Compact mode exposes `gxworks_discover`, `gxworks_read` and `gxworks_apply` under the DSH prefix `mcp__gxworks__` for both GX2 and GX3. All three modes preserve original user messages, answers, draft review, revision requests and parameter collection. Confirmation must match the current session's approved draft, approach and parameter answers.
+
+See [Desktop tool modes](docs/desktop-tool-modes.md) (Chinese) for configuration fields and usage comparisons.
+
+For source development, override the `dsh-gxworks` entry in the profile's `cordis.patch.yml`. Set `config.runtime.mode` to `source`, `sourcePath` to the absolute checkout path and `hotReload` to `true`. The source checkout needs its MCP Python dependencies. Set `workspace` to choose an engineering directory. Use `mode: bundled` to select the packaged runtime explicitly, or `mode: external` with `url` and optional `headers` to connect to a Streamable HTTP MCP endpoint.
+
 - **Environment self-check**: `inspect_native_environment` reports the installed vendor software and registry state; when a required component is missing, related calls return `CAPABILITY_UNSUPPORTED` together with alternatives.
 - **Generation-mode routing**: for new programs the backend decides automatically — a complete sequence, timing, algorithm or an explicit request to generate directly uses Direct; open-ended process trade-offs use Design (with the [independent case format](runtime/README.md#independent-io-cases)).
 - **Long output handling**: for large responses, DSH may first show a summary with a link to the complete file; follow that link to read the full result.
@@ -142,4 +151,4 @@ dsh plugin --profile web remove dsh-gxworks
 
 If GXWorks Agent has saved you time, you can buy me a coffee on [Afdian](https://ifdian.net/a/arienax) or scan the code below with WeChat. Thanks for your support!
 
-<img src="assets/wechat-reward.jpg" width="320" alt="WeChat tip code">
+![WeChat tip code](assets/wechat-reward.jpg)

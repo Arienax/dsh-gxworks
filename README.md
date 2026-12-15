@@ -4,7 +4,7 @@
 
 面向 DeepSeek Harness 的三菱 PLC 工程读写与自动化验证插件，支持梯形图（Ladder）、结构化文本（ST）、功能块图（FBD）及顺序功能图（SFC）。
 
-[![npm v0.5.2](https://img.shields.io/npm/v/dsh-gxworks?label=npm&color=blue)](https://www.npmjs.com/package/dsh-gxworks) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-green)](LICENSE) [![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/arienax/dsh-gxworks)
+[![npm v0.6.0](https://img.shields.io/npm/v/dsh-gxworks?label=npm&color=blue)](https://www.npmjs.com/package/dsh-gxworks) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-green)](LICENSE) [![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/arienax/dsh-gxworks)
 
 [赞助我](https://ifdian.net/a/arienax)
 
@@ -16,26 +16,17 @@
 
 dsh-gxworks 将 GXWorks Agent 封装为 DeepSeek Harness（DSH）标准插件，用于在对话式工程环境中执行 `.gxw` / `.gx3` 工程解析、程序候选生成及受支持程序对象的离线修改，覆盖 Ladder、ST、FBD 与 SFC 四类编程语言。插件注册 `gxworks-mcp-router` 路由技能，可根据任务意图自动调度底层工具。
 
-`dsh-gxworks@0.5.2` 为单一独立 npm 包（约 43 MB），内置 `runtime/GXWorks-Agent-MCP-windows-x64.zip`，无需额外配置 Python 环境。各版本首次启动时自动解压至本地目录，后续启动直接复用；解压完成后系统将尝试清理旧版本运行时目录（处于占用状态的目录可能予以保留）。
+`dsh-gxworks@0.6.0` 为单一独立 npm 包，内置 `runtime/GXWorks-Agent-MCP-windows-x64.zip`，无需额外配置 Python 环境。各版本首次启动时自动解压至本地目录，后续启动直接复用；解压完成后系统将尝试清理旧版本运行时目录（处于占用状态的目录可能予以保留）。
 
 ## 2. 发行信息
 
-当前版本为 **0.5.2**，与上游发行版 [`GXWorks Agent v0.5.2`](https://github.com/Arienax/gxworks-agent/releases/tag/v0.5.2) 同步发布。
+**0.6.0** 内置 [GXWorks Agent 0.6.0](https://github.com/Arienax/gxworks-agent/releases/tag/v0.6.0)，可在插件设置中选择按需加载、直连或精简模式。
 
 | 插件版本 | 内置后端 | 源码提交 | 发行日期 |
 | --- | --- | --- | --- |
-| `dsh-gxworks@0.5.2` | GXWorks Agent `0.5.2`（MCP，Windows x64） | [`594dfb7`](https://github.com/Arienax/gxworks-agent/commit/594dfb7d60d6994c900a92ce02666b9e5b50085f) | 2026-12-08 |
+| `dsh-gxworks@0.6.0` | GXWorks Agent `0.6.0`（MCP，Windows x64） | [`6613976`](https://github.com/Arienax/gxworks-agent/commit/661397652b8e5982d18e4b47835945cd92bfd45c) | 2026-12-14 |
 
-主要变更与特性：
-
-- **统一能力架构与环境检测**：引入 `NativeProvider`、`CapabilityRegistry` 能力分层架构，以及基于标准 Windows 元数据与注册表 API 的 `PlcAi.NativeCompatibility.exe`。当本地环境不满足运行前提或目标能力未就绪时，系统显式返回 `CAPABILITY_UNSUPPORTED` 并提供可用替代路径。
-- **本机 UI 诊断工具**：新增只读诊断工具 `inspect_gxworks2_ui` 与基于环境指纹缓存的用户画像工具 `save_gxworks2_ui_profile`，本地 MCP 工具总数扩充至 70 个。
-- **GX Works2 工作流**：支持 Ladder / ST / FBD / SFC 离线 `.gxw` 读写与空白模板直出、官方 CSV 交换、基于标准 Win32 / UIA 的可见编译（附带分段耗时回执），以及 MX Component / Simulator2 只读状态观测。
-- **GX Works3 工作流**：支持 21 款可编程非安全 CPU（iQ-F / iQ-R）的工程编写、PLCopen XML 交换、编译/保存/冷重开（含 FB / FUN 工程）与 Simulator3 仿真，并提供可选的 Authenticode 签名校验策略。
-- **真机验证范围**：GX Works2 可见热窗编译已在英文版 `1.635.0.1` 及 CP936 编码的 FX3U FBD 工程中完成实测；简体中文与日文界面的关闭保存提示弹窗当前需操作员人工确认。
-- **发行产物校验**：内置产物为 `GXWorks-Agent-MCP-windows-x64.zip`（43,047,357 字节，SHA-256：`9488c816f591993410be4ac8c1a06aa26b6437272c3ef50a449662219d34320c`），本发行包不包含 Full（Web + MCP）桌面整合版。
-
-完整更新日志请参阅[上游发行页](https://github.com/Arienax/gxworks-agent/releases/tag/v0.5.2)。
+在「插件 → GXWorks Agent → 工具设置」按使用场景选择模式。
 
 ## 3. 核心能力
 
@@ -45,7 +36,7 @@ dsh-gxworks 将 GXWorks Agent 封装为 DeepSeek Harness（DSH）标准插件，
 
 ## 4. 许可与合规声明
 
-dsh-gxworks 自有代码及文档采用 AGPL-3.0 协议发布；内置的 GXWorks Agent 0.5.2 后端及同步的上游技能同样遵循 AGPL-3.0，其许可与版权声明随包保留（参见[对应源码提交](runtime/backend.json)与 [AGPL-3.0 全文](https://www.gnu.org/licenses/agpl-3.0.html)）。
+dsh-gxworks 自有代码及文档采用 AGPL-3.0 协议发布；内置的 GXWorks Agent 0.6.0 后端及同步的上游技能同样遵循 AGPL-3.0，其许可与版权声明随包保留（参见[对应源码提交](https://github.com/Arienax/gxworks-agent/commit/661397652b8e5982d18e4b47835945cd92bfd45c)与 [AGPL-3.0 全文](https://www.gnu.org/licenses/agpl-3.0.html)）。
 
 **开源义务说明**：AGPL-3.0 为强著佐权（Copyleft）许可证。分发受其约束的程序或修改版本时，须按协议要求提供完整对应源码，且受许可覆盖的衍生作品须继续采用 AGPL-3.0。若对本软件进行修改并通过网络向用户提供交互式服务，亦须向相关用户免费提供该修改版本的对应源码。禁止将受许可覆盖的修改或衍生部分闭源再分发，或以网络服务形式规避上述义务。仅使用本工具生成的独立 PLC 程序不自动适用 AGPL-3.0。具体权利与义务以许可证原文为准。
 
@@ -55,7 +46,7 @@ dsh-gxworks 自有代码及文档采用 AGPL-3.0 协议发布；内置的 GXWork
 
 - 操作系统：Windows x64
 - 运行环境：Node.js ≥ 24.9
-- 宿主版本：DeepSeek Harness ≥ 0.2.2-rc.3 且 < 0.3.0（需使用包含 MCP 管理服务的 Web 或 Desktop profile）
+- 宿主版本：DeepSeek Harness ≥ 0.2.2-rc.3 且 < 0.4.0（需使用包含 MCP 管理服务的 Web 或 Desktop profile）
 
 ### 5.2 部署说明
 
@@ -122,6 +113,36 @@ dsh plugin --profile web add github:Arienax/dsh-gxworks
 
 ### 7.2 运行机制说明
 
+在 DSH 的「插件 → GXWorks Agent → 工具设置」按使用场景选择模式。
+
+| 模式 | 推荐使用场景 |
+|---|---|
+| **按需加载（推荐）** | 日常编程、工程查阅、局部修改 |
+| 直连 | 集中调试、多模块联调、反复验证 |
+| 精简 | 大型工程分析、跨程序审查、多轮排障 |
+
+等当前操作完成后点击「保存并重新连接」。重连后请重新确认尚未提交的设计草稿。「恢复默认」会预览继承值，保存后才生效。
+
+高级设置可调整本地读取预算（`readBudgetTokens`，1,000–128,000）、工具超时秒数（`toolTimeoutSeconds`，默认 600）和自动重连（`autoReconnect`）。选择可信源码目录时会启动其中的 Python 入口。外部 HTTP 模式由远端提供工具。页面的 `httpEndpoint` 留空时使用配置文件的 `url` 和 `headers`，新地址不会继承原请求头。
+
+本地开发可在 DSH profile 的 `cordis.patch.yml` 覆盖插件配置。将下面的路径换成本地源码仓库，安装该仓库的 MCP Python 依赖后刷新插件连接。
+
+```yaml
+- id: dsh-gxworks
+  config:
+    runtime:
+      mode: source
+      sourcePath: D:/Projects/gxworks-agent
+      hotReload: true
+      toolMode: compact
+```
+
+`source` 直接启动仓库的 Python 入口，支持 `workspace` 指定工程目录。设为 `bundled` 使用包内发行版。对接已部署的 Streamable HTTP MCP 时使用 `mode: external`、`url` 和可选的 `headers`。已有安装继续沿用其启动器和安装根设置。
+
+精简模式提供 `gxworks_discover`、`gxworks_read` 和 `gxworks_apply`，DSH 的实际调用名带 `mcp__gxworks__` 前缀。GX2 与 GX3 均可按需获取参数。三种模式都会传入用户原始需求和追问答复，保留方案确认、修改意见和补填参数。确认只接受当前会话中用户选定的草稿、方案和参数答案。
+
+配置字段和用量对照见[桌面版工具模式](docs/desktop-tool-modes.md)。
+
 - **环境自检**：调用 `inspect_native_environment` 可检索本机已安装的官方软件及注册表状态；若缺失必要组件，相关调用将返回 `CAPABILITY_UNSUPPORTED` 并提示替代方案。
 - **生成模式路由**：新建程序时由后端自动决策——需求包含完整步序、时序、算法或明确要求直接生成时走 Direct 模式；涉及开放式工艺权衡时走 Design 模式（支持[独立用例格式](runtime/README.md#independent-io-cases)）。
 - **长输出截断处理**：当返回数据量较大时，DSH 可能先行展示摘要并附带完整文件链接，按提示查阅全文即可。
@@ -142,4 +163,4 @@ dsh plugin --profile web remove dsh-gxworks
 
 如果 GXWorks Agent 帮你省了时间，欢迎通过[爱发电](https://ifdian.net/a/arienax)或用微信扫描下方赞赏码，请我喝杯咖啡。谢谢你的支持！
 
-<img src="assets/wechat-reward.jpg" width="320" alt="微信赞赏码">
+![微信赞赏码](assets/wechat-reward.jpg)
