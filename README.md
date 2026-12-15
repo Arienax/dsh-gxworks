@@ -4,7 +4,7 @@
 
 面向 DeepSeek Harness 的三菱 PLC 工程读写与自动化验证插件，支持梯形图（Ladder）、结构化文本（ST）、功能块图（FBD）及顺序功能图（SFC）。
 
-[![npm v0.6.0](https://img.shields.io/npm/v/dsh-gxworks?label=npm&color=blue)](https://www.npmjs.com/package/dsh-gxworks) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-green)](LICENSE) [![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/arienax/dsh-gxworks)
+[![npm v0.6.1](https://img.shields.io/npm/v/dsh-gxworks?label=npm&color=blue)](https://www.npmjs.com/package/dsh-gxworks) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-green)](LICENSE) [![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/arienax/dsh-gxworks)
 
 [赞助我](https://ifdian.net/a/arienax)
 
@@ -16,15 +16,15 @@
 
 dsh-gxworks 将 GXWorks Agent 封装为 DeepSeek Harness（DSH）标准插件，用于在对话式工程环境中执行 `.gxw` / `.gx3` 工程解析、程序候选生成及受支持程序对象的离线修改，覆盖 Ladder、ST、FBD 与 SFC 四类编程语言。插件注册 `gxworks-mcp-router` 路由技能，可根据任务意图自动调度底层工具。
 
-`dsh-gxworks@0.6.0` 为单一独立 npm 包，内置 `runtime/GXWorks-Agent-MCP-windows-x64.zip`，无需额外配置 Python 环境。各版本首次启动时自动解压至本地目录，后续启动直接复用；解压完成后系统将尝试清理旧版本运行时目录（处于占用状态的目录可能予以保留）。
+`dsh-gxworks@0.6.1` 为单一独立 npm 包，内置 `runtime/GXWorks-Agent-MCP-windows-x64.zip`，无需额外配置 Python 环境。各版本首次启动时自动解压至本地目录，后续启动直接复用；解压完成后系统将尝试清理旧版本运行时目录（处于占用状态的目录可能予以保留）。
 
 ## 2. 发行信息
 
-**0.6.0** 内置 [GXWorks Agent 0.6.0](https://github.com/Arienax/gxworks-agent/releases/tag/v0.6.0)，可在插件设置中选择按需加载、直连或精简模式。
+**0.6.1** 内置 [GXWorks Agent 0.6.1](https://github.com/Arienax/gxworks-agent/releases/tag/v0.6.1)，可在插件设置中选择按需加载、直连或精简模式。
 
 | 插件版本 | 内置后端 | 源码提交 | 发行日期 |
 | --- | --- | --- | --- |
-| `dsh-gxworks@0.6.0` | GXWorks Agent `0.6.0`（MCP，Windows x64） | [`6613976`](https://github.com/Arienax/gxworks-agent/commit/661397652b8e5982d18e4b47835945cd92bfd45c) | 2026-12-14 |
+| `dsh-gxworks@0.6.1` | GXWorks Agent `0.6.1`（MCP，Windows x64） | [`da279ce`](https://github.com/Arienax/gxworks-agent/commit/da279ce17388b75615df3e7691420860fa307021) | 2026-12-14 |
 
 在「插件 → GXWorks Agent → 工具设置」按使用场景选择模式。
 
@@ -36,7 +36,7 @@ dsh-gxworks 将 GXWorks Agent 封装为 DeepSeek Harness（DSH）标准插件，
 
 ## 4. 许可与合规声明
 
-dsh-gxworks 自有代码及文档采用 AGPL-3.0 协议发布；内置的 GXWorks Agent 0.6.0 后端及同步的上游技能同样遵循 AGPL-3.0，其许可与版权声明随包保留（参见[对应源码提交](https://github.com/Arienax/gxworks-agent/commit/661397652b8e5982d18e4b47835945cd92bfd45c)与 [AGPL-3.0 全文](https://www.gnu.org/licenses/agpl-3.0.html)）。
+dsh-gxworks 自有代码及文档采用 AGPL-3.0 协议发布；内置的 GXWorks Agent 0.6.1 后端及同步的上游技能同样遵循 AGPL-3.0，其许可与版权声明随包保留（参见[对应源码提交](https://github.com/Arienax/gxworks-agent/commit/da279ce17388b75615df3e7691420860fa307021)与 [AGPL-3.0 全文](https://www.gnu.org/licenses/agpl-3.0.html)）。
 
 **开源义务说明**：AGPL-3.0 为强著佐权（Copyleft）许可证。分发受其约束的程序或修改版本时，须按协议要求提供完整对应源码，且受许可覆盖的衍生作品须继续采用 AGPL-3.0。若对本软件进行修改并通过网络向用户提供交互式服务，亦须向相关用户免费提供该修改版本的对应源码。禁止将受许可覆盖的修改或衍生部分闭源再分发，或以网络服务形式规避上述义务。仅使用本工具生成的独立 PLC 程序不自动适用 AGPL-3.0。具体权利与义务以许可证原文为准。
 

@@ -1,12 +1,15 @@
 {
-  "version": "0.6.0",
-  "release": "0.6.0-6613976",
-  "sourceCommit": "661397652b8e5982d18e4b47835945cd92bfd45c",
+  "version": "0.6.1",
+  "release": "0.6.1-da279ce",
+  "sourceCommit": "da279ce17388b75615df3e7691420860fa307021",
   "repository": "https://github.com/Arienax/gxworks-agent",
   "archive": "GXWorks-Agent-MCP-windows-x64.zip",
   "directory": "GXWorks-Agent-MCP",
   "executable": "gxworks-agent-mcp.exe",
   "platform": "win32",
   "arch": "x64",
-  "toolModes": ["direct", "compact"]
+  "toolModes": [
+    "direct",
+    "compact"
+  ]
 }

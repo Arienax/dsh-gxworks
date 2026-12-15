@@ -4,7 +4,7 @@
 
 A DeepSeek Harness plugin for Mitsubishi PLC project authoring, editing and automated verification, covering Ladder, Structured Text (ST), Function Block Diagram (FBD) and Sequential Function Chart (SFC).
 
-[![npm v0.6.0](https://img.shields.io/npm/v/dsh-gxworks?label=npm&color=blue)](https://www.npmjs.com/package/dsh-gxworks) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-green)](LICENSE) [![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/arienax/dsh-gxworks)
+[![npm v0.6.1](https://img.shields.io/npm/v/dsh-gxworks?label=npm&color=blue)](https://www.npmjs.com/package/dsh-gxworks) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-green)](LICENSE) [![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/arienax/dsh-gxworks)
 
 [Sponsor me](https://ifdian.net/a/arienax)
 
@@ -16,15 +16,15 @@ Links: [Releases](https://github.com/Arienax/gxworks-agent/releases) · [npm](ht
 
 dsh-gxworks packages GXWorks Agent as a standard DeepSeek Harness (DSH) plugin for analysing `.gxw` / `.gx3` projects, generating program candidates and editing supported program objects offline inside a conversational engineering session, across Ladder, ST, FBD and SFC. The plugin registers the `gxworks-mcp-router` skill, which selects the underlying tools from the task intent.
 
-`dsh-gxworks@0.6.0` is a single self-contained npm package with `runtime/GXWorks-Agent-MCP-windows-x64.zip` bundled, so no separate Python setup is required. Each version extracts to a local directory on first launch and is reused afterwards; once extraction completes, the plugin tries to remove older runtime directories, and directories still in use may be kept.
+`dsh-gxworks@0.6.1` is a single self-contained npm package with `runtime/GXWorks-Agent-MCP-windows-x64.zip` bundled, so no separate Python setup is required. Each version extracts to a local directory on first launch and is reused afterwards; once extraction completes, the plugin tries to remove older runtime directories, and directories still in use may be kept.
 
 ## 2. Release information
 
-Version **0.6.0** bundles [GXWorks Agent 0.6.0](https://github.com/Arienax/gxworks-agent/releases/tag/v0.6.0). Choose On-demand, Direct or Compact in the plugin settings.
+Version **0.6.1** bundles [GXWorks Agent 0.6.1](https://github.com/Arienax/gxworks-agent/releases/tag/v0.6.1). Choose On-demand, Direct or Compact in the plugin settings.
 
 | Plugin version | Bundled backend | Source commit | Released |
 | --- | --- | --- | --- |
-| `dsh-gxworks@0.6.0` | GXWorks Agent `0.6.0` (MCP, Windows x64) | [`6613976`](https://github.com/Arienax/gxworks-agent/commit/661397652b8e5982d18e4b47835945cd92bfd45c) | 2026-12-14 |
+| `dsh-gxworks@0.6.1` | GXWorks Agent `0.6.1` (MCP, Windows x64) | [`da279ce`](https://github.com/Arienax/gxworks-agent/commit/da279ce17388b75615df3e7691420860fa307021) | 2026-12-14 |
 
 Choose a mode for your task under **Plugins → GXWorks Agent → Tool settings**.
 
@@ -36,7 +36,7 @@ Choose a mode for your task under **Plugins → GXWorks Agent → Tool settings*
 
 ## 4. License and compliance
 
-dsh-gxworks code and documentation are released under AGPL-3.0; the bundled GXWorks Agent 0.6.0 backend and the synchronized upstream skill are also AGPL-3.0, with their notices preserved (see the [corresponding source commit](https://github.com/Arienax/gxworks-agent/commit/661397652b8e5982d18e4b47835945cd92bfd45c) and the [AGPL-3.0 text](https://www.gnu.org/licenses/agpl-3.0.html)).
+dsh-gxworks code and documentation are released under AGPL-3.0; the bundled GXWorks Agent 0.6.1 backend and the synchronized upstream skill are also AGPL-3.0, with their notices preserved (see the [corresponding source commit](https://github.com/Arienax/gxworks-agent/commit/da279ce17388b75615df3e7691420860fa307021) and the [AGPL-3.0 text](https://www.gnu.org/licenses/agpl-3.0.html)).
 
 **Open-source obligations**: AGPL-3.0 is a strong copyleft license. Distributing covered programs or modified versions requires providing the complete Corresponding Source, and covered derivative works must remain under AGPL-3.0. A modified version offered to users as an interactive network service must also offer those users the Corresponding Source free of charge. Shipping covered modifications or derivatives as closed source, or using a network service to avoid these obligations, is not permitted. Independent PLC programs produced with this tool do not automatically become AGPL-3.0. The license text governs the exact rights and obligations.
 

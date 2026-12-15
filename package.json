@@ -1,6 +1,6 @@
 {
   "name": "dsh-gxworks",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Use natural language to analyze, generate and edit Mitsubishi PLC programs for GX Works2 and GX Works3. Compile projects, run simulations and search official manuals.",
   "license": "AGPL-3.0",
   "author": "Arienax",

@@ -3,7 +3,7 @@
 # Bundled GXWorks Agent backend
 
 `GXWorks-Agent-MCP-windows-x64.zip` is built with the upstream release script
-from [GXWorks Agent](https://github.com/Arienax/gxworks-agent) for release `0.6.0`.
+from [GXWorks Agent](https://github.com/Arienax/gxworks-agent) for release `0.6.1`.
 [backend.json](backend.json) records the exact source commit and cache directory identifier.
 The router skill is copied verbatim from `skills/gxworks-mcp-router/` in that
 checkout and is distributed under AGPL-3.0.
