@@ -1,4 +1,6 @@
-// SPDX-License-Identifier: AGPL-3.0
+// Copyright 2026 Arienax
+// SPDX-License-Identifier: AGPL-3.0-only
+// dsh-gxworks by Arienax. See LICENSE and ADDITIONAL-TERMS.md (AGPLv3 Section 7).
 
 /** Exercise the installed package's bundled backend with no external GXWorks Agent or Python. */
 import assert from 'node:assert/strict'
@@ -11,6 +13,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 import { once } from 'node:events'
 
 const installed = resolve(process.argv[2] || join(dirname(fileURLToPath(import.meta.url)), '..'))
+const { version } = JSON.parse(await readFile(join(installed, 'package.json'), 'utf8'))
 const manualCache = process.argv[3] && resolve(process.argv[3])
 const scratch = await mkdtemp(join(tmpdir(), 'dsh-gxworks-install-'))
 const user = join(scratch, 'user')
@@ -79,7 +82,7 @@ async function call(name, arguments_) {
 }
 try {
   const initialized = await request('initialize', {
-    protocolVersion: '2025-03-26', capabilities: {}, clientInfo: { name: 'dsh-gxworks-package-check', version: '0.2.0' },
+    protocolVersion: '2025-03-26', capabilities: {}, clientInfo: { name: 'dsh-gxworks-package-check', version },
   })
   child.stdin.write(`${JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' })}\n`)
   assert(initialized.serverInfo.name)

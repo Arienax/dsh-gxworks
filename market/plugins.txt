@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0
+# SPDX-License-Identifier: AGPL-3.0-only
 
 # 插件市场来源列表：每行一个 npm 包名或 https Git 仓库 URL。
 # 发布 docs/index.json 前，核对 versions，只保留本次要推荐的 npm 版本。

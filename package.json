@@ -2,7 +2,7 @@
   "name": "dsh-gxworks",
   "version": "0.6.1",
   "description": "Use natural language to analyze, generate and edit Mitsubishi PLC programs for GX Works2 and GX Works3. Compile projects, run simulations and search official manuals.",
-  "license": "AGPL-3.0",
+  "license": "AGPL-3.0-only",
   "author": "Arienax",
   "homepage": "https://github.com/Arienax/dsh-gxworks#readme",
   "repository": {
@@ -37,6 +37,8 @@
     "scripts/check-package.mjs",
     "scripts/benchmark_desktop.py",
     "docs/desktop-tool-modes.md",
+    "docs/INTERFACE-PROVENANCE.md",
+    "docs/NATIVE-CAPABILITIES.md",
     "skills/**/*.md",
     "skills/**/*.txt",
     "locale/*.json",
@@ -44,7 +46,10 @@
     "assets/wechat-reward.jpg",
     "README.md",
     "README.en.md",
-    "LICENSE"
+    "LICENSE",
+    "NOTICE",
+    "ADDITIONAL-TERMS.md",
+    "LICENSE-SCOPE.md"
   ],
   "scripts": {
     "test": "node --test tests/*.test.mjs",

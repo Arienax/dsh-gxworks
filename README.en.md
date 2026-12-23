@@ -1,10 +1,11 @@
-<!-- SPDX-License-Identifier: AGPL-3.0 -->
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- dsh-gxworks by Arienax. See ADDITIONAL-TERMS.md (AGPLv3 Section 7). -->
 
 # dsh-gxworks
 
 A DeepSeek Harness plugin for Mitsubishi PLC project authoring, editing and automated verification, covering Ladder, Structured Text (ST), Function Block Diagram (FBD) and Sequential Function Chart (SFC).
 
-[![npm v0.6.1](https://img.shields.io/npm/v/dsh-gxworks?label=npm&color=blue)](https://www.npmjs.com/package/dsh-gxworks) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-green)](LICENSE) [![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/arienax/dsh-gxworks)
+[![npm v0.6.1](https://img.shields.io/npm/v/dsh-gxworks?label=npm&color=blue)](https://www.npmjs.com/package/dsh-gxworks) [![license: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-green)](LICENSE) [![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/arienax/dsh-gxworks)
 
 [Sponsor me](https://ifdian.net/a/arienax)
 
@@ -22,9 +23,9 @@ dsh-gxworks packages GXWorks Agent as a standard DeepSeek Harness (DSH) plugin f
 
 Version **0.6.1** bundles [GXWorks Agent 0.6.1](https://github.com/Arienax/gxworks-agent/releases/tag/v0.6.1). Choose On-demand, Direct or Compact in the plugin settings.
 
-| Plugin version | Bundled backend | Source commit | Released |
-| --- | --- | --- | --- |
-| `dsh-gxworks@0.6.1` | GXWorks Agent `0.6.1` (MCP, Windows x64) | [`da279ce`](https://github.com/Arienax/gxworks-agent/commit/da279ce17388b75615df3e7691420860fa307021) | 2026-12-14 |
+| Plugin version | Bundled backend | Source commit |
+| --- | --- | --- |
+| `dsh-gxworks@0.6.1` | GXWorks Agent `0.6.1` (MCP, Windows x64) | [`da279ce`](https://github.com/Arienax/gxworks-agent/commit/da279ce17388b75615df3e7691420860fa307021) |
 
 Choose a mode for your task under **Plugins → GXWorks Agent → Tool settings**.
 
@@ -36,9 +37,11 @@ Choose a mode for your task under **Plugins → GXWorks Agent → Tool settings*
 
 ## 4. License and compliance
 
-dsh-gxworks code and documentation are released under AGPL-3.0; the bundled GXWorks Agent 0.6.1 backend and the synchronized upstream skill are also AGPL-3.0, with their notices preserved (see the [corresponding source commit](https://github.com/Arienax/gxworks-agent/commit/da279ce17388b75615df3e7691420860fa307021) and the [AGPL-3.0 text](https://www.gnu.org/licenses/agpl-3.0.html)).
+Arienax developed this plugin under [AGPL-3.0-only](LICENSE). The [Section 7 terms](ADDITIONAL-TERMS.md) apply to marked material. See [license scope](LICENSE-SCOPE.md) and [NOTICE](NOTICE).
 
-**Open-source obligations**: AGPL-3.0 is a strong copyleft license. Distributing covered programs or modified versions requires providing the complete Corresponding Source, and covered derivative works must remain under AGPL-3.0. A modified version offered to users as an interactive network service must also offer those users the Corresponding Source free of charge. Shipping covered modifications or derivatives as closed source, or using a network service to avoid these obligations, is not permitted. Independent PLC programs produced with this tool do not automatically become AGPL-3.0. The license text governs the exact rights and obligations.
+The bundled GXWorks Agent 0.6.1 backend and the synchronized router skill retain their upstream licenses and notices. See the [corresponding source commit](https://github.com/Arienax/gxworks-agent/commit/da279ce17388b75615df3e7691420860fa307021) and [runtime notes](runtime/README.md).
+
+When distributing covered binaries, provide Corresponding Source under AGPL Section 6. If users interact remotely with your modified version over a network, prominently offer them access to its Corresponding Source at no charge under Section 13. Independent PLC programs do not become AGPL-covered merely because you generated them with this tool.
 
 ## 5. Installation and deployment
 
@@ -152,3 +155,7 @@ dsh plugin --profile web remove dsh-gxworks
 If GXWorks Agent has saved you time, you can buy me a coffee on [Afdian](https://ifdian.net/a/arienax) or scan the code below with WeChat. Thanks for your support!
 
 ![WeChat tip code](assets/wechat-reward.jpg)
+
+## Commercial licensing
+
+Commercial use under the AGPL and applicable additional terms requires no separate license. To discuss other terms for proprietary redistribution or OEM integration, contact Arienax [Arienax1226@gmail.com](mailto:Arienax1226@gmail.com).

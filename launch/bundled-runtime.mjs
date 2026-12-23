@@ -1,4 +1,6 @@
-// SPDX-License-Identifier: AGPL-3.0
+// Copyright 2026 Arienax
+// SPDX-License-Identifier: AGPL-3.0-only
+// dsh-gxworks by Arienax. See LICENSE and ADDITIONAL-TERMS.md (AGPLv3 Section 7).
 
 /** Deploy the complete, bundled MCP release locally. No downloads or Python setup. */
 import { execFileSync } from 'node:child_process'

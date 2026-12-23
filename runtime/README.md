@@ -1,4 +1,5 @@
-<!-- SPDX-License-Identifier: AGPL-3.0 -->
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Additional terms under Section 7 of the GNU AGPLv3 apply. See ../ADDITIONAL-TERMS.md. -->
 
 # Bundled GXWorks Agent backend
 
@@ -6,7 +7,9 @@
 from [GXWorks Agent](https://github.com/Arienax/gxworks-agent) for release `0.6.1`.
 [backend.json](backend.json) records the exact source commit and cache directory identifier.
 The router skill is copied verbatim from `skills/gxworks-mcp-router/` in that
-checkout and is distributed under AGPL-3.0.
+checkout. The backend and the skill retain the AGPLv3 terms and notices of
+their upstream release. The [plugin's additional terms](../ADDITIONAL-TERMS.md)
+apply only to the material identified in [the plugin's license scope](../LICENSE-SCOPE.md).
 
 The `dsh-gxworks` npm package includes the complete archive at
 `runtime/GXWorks-Agent-MCP-windows-x64.zip`. The launcher reads the ZIP directly

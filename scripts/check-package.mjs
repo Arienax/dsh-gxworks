@@ -1,4 +1,6 @@
-// SPDX-License-Identifier: AGPL-3.0
+// Copyright 2026 Arienax
+// SPDX-License-Identifier: AGPL-3.0-only
+// dsh-gxworks by Arienax. See LICENSE and ADDITIONAL-TERMS.md (AGPLv3 Section 7).
 
 /** Verify the npm package includes the complete bundled backend. */
 import { execFileSync } from 'node:child_process'
@@ -55,6 +57,14 @@ function syncRelease(pluginVersion) {
 
 try {
   const manifest = JSON.parse(readFileSync(join(packageRoot, 'package.json'), 'utf8'))
+  if (manifest.license !== 'AGPL-3.0-only') {
+    throw new Error('package.json 的 license 应为 AGPL-3.0-only')
+  }
+  for (const name of ['LICENSE', 'NOTICE', 'ADDITIONAL-TERMS.md', 'LICENSE-SCOPE.md']) {
+    if (!manifest.files?.includes(name) || !readFileSync(join(packageRoot, name), 'utf8').trim()) {
+      throw new Error(`插件发布包必须包含非空的 ${name}`)
+    }
+  }
   const archivePath = `runtime/${backend.archive}`
   if (!manifest.files?.includes(archivePath)) {
     throw new Error(`package.json 的 files 必须包含 ${archivePath}`)
