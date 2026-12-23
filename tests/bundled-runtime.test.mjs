@@ -1,4 +1,6 @@
-// SPDX-License-Identifier: AGPL-3.0
+// Copyright 2026 Arienax
+// SPDX-License-Identifier: AGPL-3.0-only
+// dsh-gxworks by Arienax. See LICENSE and ADDITIONAL-TERMS.md (AGPLv3 Section 7).
 
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
@@ -17,6 +19,24 @@ test('the launcher starts through a linked Desktop installation', t => {
   const output = execFileSync(process.execPath,
     [join(installed, 'launch', 'mcp-launch.mjs'), '--print-plan', '--agent-root', root], { encoding: 'utf8' })
   assert.equal(JSON.parse(output).printPlan, true)
+})
+
+test('the npm package ships plugin license notices outside the bundled backend', () => {
+  const manifest = JSON.parse(readFileSync(join(packageRoot, 'package.json'), 'utf8'))
+  assert.equal(manifest.license, 'AGPL-3.0-only')
+  for (const file of ['LICENSE', 'NOTICE', 'ADDITIONAL-TERMS.md', 'LICENSE-SCOPE.md']) {
+    assert(manifest.files.includes(file), file)
+    assert(readFileSync(join(packageRoot, file), 'utf8').trim(), file)
+  }
+})
+
+test('the packaged router can follow its links to the backend documentation', () => {
+  const manifest = JSON.parse(readFileSync(join(packageRoot, 'package.json'), 'utf8'))
+  const workflow = readFileSync(join(packageRoot, 'skills/gxworks-mcp-router/references/workflows.md'), 'utf8')
+  for (const [, file] of workflow.matchAll(/\]\(\.\.\/\.\.\/\.\.\/(docs\/[^)#]+\.md)/g)) {
+    assert(manifest.files.includes(file), file)
+    assert(existsSync(join(packageRoot, file)), file)
+  }
 })
 
 test('the npm package includes the complete runtime ZIP without separate runtime dependencies', () => {

@@ -1,4 +1,6 @@
-// SPDX-License-Identifier: AGPL-3.0
+// Copyright 2026 Arienax
+// SPDX-License-Identifier: AGPL-3.0-only
+// dsh-gxworks by Arienax. See LICENSE and ADDITIONAL-TERMS.md (AGPLv3 Section 7).
 
 // Present backend drafts through DSH user questions; no PLC generation policy.
 // A draft can be complete except for facts only the human can supply. Those

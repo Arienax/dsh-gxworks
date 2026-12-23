@@ -1,0 +1,15 @@
+dsh-gxworks
+Copyright 2026 Arienax
+Originally developed by Arienax.
+https://github.com/Arienax/dsh-gxworks
+
+The plugin is licensed under AGPL-3.0-only. See LICENSE, LICENSE-SCOPE.md
+and the Section 7 terms in ADDITIONAL-TERMS.md for marked material.
+
+The bundled GXWorks Agent runtime and router skill retain their upstream
+licenses and notices. See runtime/backend.json for the source revision
+and the accompanying archive for notices and dependency licenses.
+
+插件原作者为 Arienax。插件采用 AGPL-3.0-only，标注适用的部分另见
+ADDITIONAL-TERMS.md。随附的 GXWorks Agent 运行时与路由技能保留上游版本
+的许可与声明。源码版本见 runtime/backend.json，第三方声明见内嵌压缩包。

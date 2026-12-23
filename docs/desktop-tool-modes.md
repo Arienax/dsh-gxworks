@@ -1,3 +1,6 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- dsh-gxworks by Arienax. See ../ADDITIONAL-TERMS.md (AGPLv3 Section 7). -->
+
 # DSH 桌面版工具模式对照
 
 ## 配置字段
@@ -8,7 +11,7 @@
 |---|---|---|---|
 | 按需加载 | `direct` | `on-demand` | DSH 先提供操作摘要，按需调用 `load_tools`。宿主支持时显示 |
 | 直连（默认） | `direct` | `eager` | 首轮提供全部工具 |
-| 精简 | `compact` | `eager` | 需要支持精简模式的本地后端，内置 0.6.0 可用 |
+| 精简 | `compact` | `eager` | 需本地后端支持精简模式，插件内置后端已支持 |
 
 ## 直连与精简的用量对照
 

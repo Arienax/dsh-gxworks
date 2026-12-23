@@ -1,4 +1,6 @@
-// SPDX-License-Identifier: AGPL-3.0
+// Copyright 2026 Arienax
+// SPDX-License-Identifier: AGPL-3.0-only
+// dsh-gxworks by Arienax. See LICENSE and ADDITIONAL-TERMS.md (AGPLv3 Section 7).
 // Only the DSH bundle entry imports host-provided packages. The standalone
 // launcher and SDK file entry still work outside a desktop profile.
 import z from '@deepseek-ai/schemastery'

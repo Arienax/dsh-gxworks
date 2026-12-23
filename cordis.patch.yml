@@ -1,4 +1,6 @@
-# SPDX-License-Identifier: AGPL-3.0
+# Copyright 2026 Arienax
+# SPDX-License-Identifier: AGPL-3.0-only
+# dsh-gxworks by Arienax. See LICENSE and ADDITIONAL-TERMS.md (AGPLv3 Section 7).
 
 # ============================================================================
 # dsh-gxworks —— 把 GXWorks Agent 的 MCP 服务与路由 Skill 挂进 DeepSeek Harness
